@@ -1,0 +1,14 @@
+{
+  "title": "About",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "About the guide"
+    },
+    {
+      "type": "paragraph",
+      "text": "This fictional museum guide demonstrates an application built from JSON."
+    }
+  ]
+}

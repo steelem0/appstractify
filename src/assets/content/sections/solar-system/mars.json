@@ -1,0 +1,117 @@
+{
+  "title": {
+    "en": "Mars",
+    "fr": "Mars"
+  },
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "Mars, a world of clues",
+        "fr": "Mars, un monde d’indices"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Mars has a thin atmosphere and a surface marked by craters, plains and ancient channels. Exploring it means learning to ask careful questions of rocks and landscapes.",
+        "fr": "Mars possède une atmosphère ténue et une surface marquée de cratères, de plaines et d’anciens chenaux. L’explorer, c’est apprendre à interroger les roches et les paysages."
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/mars.svg",
+      "alt": {
+        "en": "Schematic rust-coloured Mars with dark craters and a pale polar cap against a dark sky.",
+        "fr": "Schéma de Mars couleur rouille, avec des cratères sombres et une calotte polaire pâle sur un ciel sombre."
+      },
+      "caption": {
+        "en": "Original schematic illustration, not a spacecraft photograph. Activate to open the zoomable web viewer.",
+        "fr": "Illustration schématique originale, et non une photographie spatiale. Activez-la pour ouvrir la visionneuse web avec zoom."
+      }
+    },
+    {
+      "type": "card",
+      "title": {
+        "en": "Reading a landscape",
+        "fr": "Lire un paysage"
+      },
+      "children": [
+        {
+          "type": "paragraph",
+          "sentences": [
+            {
+              "fragments": [
+                {
+                  "text": {
+                    "en": "A crater can be a ",
+                    "fr": "Un cratère peut être un "
+                  }
+                },
+                {
+                  "text": {
+                    "en": "clue",
+                    "fr": "indice"
+                  },
+                  "bold": true,
+                  "italic": true
+                },
+                {
+                  "text": {
+                    "en": ", but a clue needs context.",
+                    "fr": " ; mais un indice a besoin de contexte."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "sentences": [
+            {
+              "fragments": [
+                {
+                  "text": {
+                    "en": "A quick guess",
+                    "fr": "Une supposition rapide"
+                  },
+                  "strikethrough": true
+                },
+                {
+                  "text": {
+                    "en": " → a testable question.",
+                    "fr": " → une question vérifiable."
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "button",
+          "text": {
+            "en": "How we explore",
+            "fr": "Comment explorer"
+          },
+          "action": {
+            "type": "navigate",
+            "target": "/solar-system/mars/exploration"
+          },
+          "icon": "arrow-forward-outline",
+          "iconPosition": "end"
+        }
+      ]
+    }
+  ],
+  "sections": [
+    "exploration"
+  ],
+  "icon": "planet-outline",
+  "description": {
+    "en": "Read the clues left in the landscapes of the red planet.",
+    "fr": "Lisez les indices laissés dans les paysages de la planète rouge."
+  },
+  "image": "images/mars.svg"
+}

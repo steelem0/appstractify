@@ -1,0 +1,216 @@
+[
+  {
+    "name": "shared value",
+    "value": "Earth",
+    "language": "fr",
+    "expected": "Earth",
+    "expectedLanguage": null,
+    "languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "defaultLanguage": "fr"
+  },
+  {
+    "name": "English",
+    "value": {
+      "en": "Earth",
+      "fr": "Terre"
+    },
+    "language": "en",
+    "expected": "Earth",
+    "expectedLanguage": "en",
+    "languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "defaultLanguage": "fr"
+  },
+  {
+    "name": "French",
+    "value": {
+      "en": "Earth",
+      "fr": "Terre"
+    },
+    "language": "fr",
+    "expected": "Terre",
+    "expectedLanguage": "fr",
+    "languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "defaultLanguage": "fr"
+  },
+  {
+    "name": "German",
+    "value": {
+      "en": "Earth",
+      "fr": "Terre",
+      "de": "Erde"
+    },
+    "language": "de",
+    "expected": "Erde",
+    "expectedLanguage": "de",
+    "languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "defaultLanguage": "fr"
+  },
+  {
+    "name": "configured default fallback",
+    "value": {
+      "en": "Earth",
+      "fr": "Terre"
+    },
+    "language": "de",
+    "expected": "Terre",
+    "expectedLanguage": "fr",
+    "languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "defaultLanguage": "fr"
+  },
+  {
+    "name": "configured order fallback",
+    "value": {
+      "en": "Earth"
+    },
+    "language": "de",
+    "expected": "Earth",
+    "expectedLanguage": "en",
+    "languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "defaultLanguage": "fr"
+  },
+  {
+    "name": "empty fragment is intentional",
+    "value": {
+      "en": "optional",
+      "fr": ""
+    },
+    "language": "fr",
+    "expected": "",
+    "expectedLanguage": "fr",
+    "languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "defaultLanguage": "fr"
+  },
+  {
+    "name": "literal quotes",
+    "value": {
+      "en": "Visitor's \"guide\"",
+      "fr": "Guide du visiteur"
+    },
+    "language": "en",
+    "expected": "Visitor's \"guide\"",
+    "expectedLanguage": "en",
+    "languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "defaultLanguage": "fr"
+  },
+  {
+    "name": "literal delimiters",
+    "value": "Pipes | and {braces}",
+    "language": "de",
+    "expected": "Pipes | and {braces}",
+    "expectedLanguage": null,
+    "languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "defaultLanguage": "fr"
+  },
+  {
+    "name": "literal backslash",
+    "value": "Path: A\\B",
+    "language": "de",
+    "expected": "Path: A\\B",
+    "expectedLanguage": null,
+    "languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "defaultLanguage": "fr"
+  },
+  {
+    "name": "asset variants",
+    "value": {
+      "en": "images/en.svg",
+      "fr": "images/fr.svg"
+    },
+    "language": "fr",
+    "expected": "images/fr.svg",
+    "expectedLanguage": "fr",
+    "languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "defaultLanguage": "fr"
+  },
+  {
+    "name": "URL variants",
+    "value": {
+      "en": "https://example.org/en",
+      "fr": "https://example.org/fr"
+    },
+    "language": "fr",
+    "expected": "https://example.org/fr",
+    "expectedLanguage": "fr",
+    "languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "defaultLanguage": "fr"
+  },
+  {
+    "name": "unconfigured requested language",
+    "value": {
+      "en": "Earth",
+      "fr": "Terre"
+    },
+    "language": "es",
+    "expected": "Terre",
+    "expectedLanguage": "fr",
+    "languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "defaultLanguage": "fr"
+  },
+  {
+    "name": "unconfigured translation ignored",
+    "value": {
+      "es": "Tierra"
+    },
+    "language": "fr",
+    "expected": null,
+    "expectedLanguage": null,
+    "languages": [
+      "en",
+      "fr",
+      "de"
+    ],
+    "defaultLanguage": "fr"
+  }
+]

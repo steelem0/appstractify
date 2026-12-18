@@ -1,0 +1,36 @@
+{
+  "title": {
+    "en": "Collection",
+    "fr": "Collection"
+  },
+  "icon": "albums-outline",
+  "description": {
+    "en": "Find a room and follow its stories.",
+    "fr": "Découvrez une salle et ses histoires."
+  },
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "Explore the collection",
+        "fr": "Explorer la collection"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Each room is a child section in the guide.",
+        "fr": "Chaque salle est une sous-section du guide."
+      }
+    },
+    {
+      "type": "section-menu",
+      "source": "children",
+      "layout": "cards"
+    }
+  ],
+  "sections": [
+    "garden"
+  ]
+}

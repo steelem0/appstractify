@@ -1,0 +1,126 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "urn:appstractify:app",
+  "title": "Application configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "version",
+    "languages",
+    "defaultLanguage",
+    "sections"
+  ],
+  "properties": {
+    "name": {
+      "$ref": "urn:appstractify:localization#/definitions/text"
+    },
+    "version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "languages": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "urn:appstractify:localization#/definitions/language"
+      }
+    },
+    "defaultLanguage": {
+      "$ref": "urn:appstractify:localization#/definitions/language"
+    },
+    "sections": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+        "description": "A lowercase filename slug without extension or directory separators."
+      },
+      "description": "Ordered root section slugs; duplicate references are diagnosed by the loader."
+    },
+    "logo": {
+      "$ref": "urn:appstractify:localization#/definitions/asset"
+    },
+    "ui": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "openMenu": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "closeMenu": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "back": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "overview": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "subsections": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "exploreSections": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "exploreChildren": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "noSections": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "navigation": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "language": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "skip": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "loading": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "configurationError": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "unavailable": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "notFound": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "returnHome": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "diagnostics": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "imageUnavailable": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "viewImage": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "close": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "zoomIn": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "zoomOut": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "viewer": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        },
+        "invalidAction": {
+          "$ref": "urn:appstractify:localization#/definitions/text"
+        }
+      },
+      "description": "Optional translations of framework controls and announcements. Built-in English/French are used for omitted keys."
+    }
+  }
+}

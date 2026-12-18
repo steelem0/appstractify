@@ -1,0 +1,15 @@
+{
+  "title": "Home",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Reference guide"
+    },
+    {
+      "type": "section-menu",
+      "source": "root",
+      "layout": "cards"
+    }
+  ]
+}

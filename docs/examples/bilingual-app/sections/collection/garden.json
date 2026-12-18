@@ -1,0 +1,49 @@
+{
+  "title": {
+    "en": "Garden room",
+    "fr": "Salle du jardin"
+  },
+  "icon": "leaf-outline",
+  "description": {
+    "en": "Look closely at leaves and seeds.",
+    "fr": "Observez les feuilles et les graines."
+  },
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "The garden room",
+        "fr": "La salle du jardin"
+      }
+    },
+    {
+      "type": "card",
+      "title": {
+        "en": "Notice a pattern",
+        "fr": "Repérer un motif"
+      },
+      "children": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Compare the edges of two leaves. Describe what you notice.",
+            "fr": "Comparez le bord de deux feuilles. Décrivez ce que vous observez."
+          }
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "text": {
+        "en": "Return to the collection",
+        "fr": "Retourner à la collection"
+      },
+      "action": {
+        "type": "navigate",
+        "target": "/collection"
+      },
+      "fill": "outline"
+    }
+  ]
+}

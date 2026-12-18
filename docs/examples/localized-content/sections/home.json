@@ -1,0 +1,80 @@
+{
+  "title": {
+    "en": "Home",
+    "fr": "Accueil",
+    "de": "Startseite"
+  },
+  "image": {
+    "en": "images/en/solar-system.svg",
+    "fr": "images/fr/solar-system.svg",
+    "de": "images/de/solar-system.svg"
+  },
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "One structure, three languages",
+        "fr": "Une structure, trois langues",
+        "de": "Eine Struktur, drei Sprachen"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Select a language. The text and labeled diagram change together.",
+        "fr": "Choisissez une langue. Le texte et le diagramme légendé changent ensemble.",
+        "de": "Wählen Sie eine Sprache. Text und beschriftetes Diagramm ändern sich gemeinsam."
+      }
+    },
+    {
+      "type": "image",
+      "src": {
+        "en": "images/en/solar-system.svg",
+        "fr": "images/fr/solar-system.svg",
+        "de": "images/de/solar-system.svg"
+      },
+      "fullSrc": {
+        "en": "images/solar-system-full-en.svg",
+        "fr": "images/solar-system-full-fr.svg",
+        "de": "images/solar-system-full-de.svg"
+      },
+      "alt": {
+        "en": "The Sun and eight planets, in order from Mercury to Neptune. Positions and sizes are illustrative.",
+        "fr": "Le Soleil et huit planètes, de Mercure à Neptune. Positions et tailles illustratives.",
+        "de": "Die Sonne und acht Planeten, von Merkur bis Neptun. Anordnung und Größen sind illustrativ."
+      },
+      "caption": {
+        "en": "An original translated diagram.",
+        "fr": "Un diagramme original traduit.",
+        "de": "Ein eigens erstelltes übersetztes Diagramm."
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/earth.svg",
+      "alt": {
+        "en": "A schematic Earth with blue oceans and green land.",
+        "fr": "Une Terre schématique avec des océans bleus et des terres vertes.",
+        "de": "Eine schematische Erde mit blauen Ozeanen und grünen Landflächen."
+      },
+      "zoom": false
+    },
+    {
+      "type": "button",
+      "text": {
+        "en": "Read the resources",
+        "fr": "Consulter les ressources",
+        "de": "Ressourcen lesen"
+      },
+      "action": {
+        "type": "navigate",
+        "target": "/resources"
+      }
+    },
+    {
+      "type": "section-menu",
+      "source": "root"
+    }
+  ]
+}

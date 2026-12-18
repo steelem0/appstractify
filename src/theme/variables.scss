@@ -1,2 +1,81 @@
-// For information on how to create your own theme, please refer to:
-// https://ionicframework.com/docs/theming/
+/* Shared defaults for the shell and content views. Future theme configuration can
+   replace these tokens without changing rendering components. */
+:root {
+  color-scheme: light;
+  --ion-font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ion-background-color: #f3f6f8;
+  --ion-text-color: #20313b;
+  --ion-color-primary: #28546a;
+  --ion-color-primary-rgb: 40, 84, 106;
+  --ion-color-primary-contrast: #fff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #234a5d;
+  --ion-color-primary-tint: #3e6579;
+  --ion-color-secondary: #385d64;
+  --ion-color-secondary-rgb: 56, 93, 100;
+  --ion-color-secondary-contrast: #fff;
+  --ion-color-secondary-shade: #315258;
+  --ion-color-secondary-tint: #4c6d74;
+  --ion-color-tertiary: #65537b;
+  --ion-color-tertiary-rgb: 101, 83, 123;
+  --ion-color-tertiary-contrast: #fff;
+  --ion-color-tertiary-shade: #59496c;
+  --ion-color-tertiary-tint: #746488;
+  --ion-color-success: #216c50;
+  --ion-color-success-rgb: 33, 108, 80;
+  --ion-color-success-contrast: #fff;
+  --ion-color-success-shade: #1d5f46;
+  --ion-color-success-tint: #377b62;
+  --ion-color-warning: #f4c465;
+  --ion-color-warning-rgb: 244, 196, 101;
+  --ion-color-warning-contrast: #20313b;
+  --ion-color-warning-shade: #d7ac59;
+  --ion-color-warning-tint: #f5ca74;
+  --ion-color-danger: #a32e43;
+  --ion-color-danger-rgb: 163, 46, 67;
+  --ion-color-danger-contrast: #fff;
+  --ion-color-danger-shade: #8f283b;
+  --ion-color-danger-tint: #ac4356;
+  --ion-color-light: #eef3f6;
+  --ion-color-light-rgb: 238, 243, 246;
+  --ion-color-light-contrast: #20313b;
+  --ion-color-light-shade: #d1d6d8;
+  --ion-color-light-tint: #f0f4f7;
+  --ion-color-medium: #52636d;
+  --ion-color-medium-rgb: 82, 99, 109;
+  --ion-color-medium-contrast: #fff;
+  --ion-color-medium-shade: #485760;
+  --ion-color-medium-tint: #63737c;
+  --ion-color-dark: #192b35;
+  --ion-color-dark-rgb: 25, 43, 53;
+  --ion-color-dark-contrast: #fff;
+  --ion-color-dark-shade: #16262f;
+  --ion-color-dark-tint: #30404a;
+
+  --app-surface: #fff;
+  --app-surface-subtle: #eef3f6;
+  --app-border: #d2dfe6;
+  --app-muted: #516570;
+  --app-focus: #956000;
+  --app-error: #962b3f;
+  --app-warning-ink: #805a10;
+  --app-space-1: 0.25rem;
+  --app-space-2: 0.5rem;
+  --app-space-3: 0.75rem;
+  --app-space-4: 1rem;
+  --app-space-5: 1.5rem;
+  --app-space-6: 2rem;
+  --app-space-7: 3rem;
+  --app-radius: 0.75rem;
+  --app-card-radius: 1rem;
+  --app-card-shadow: 0 3px 12px rgb(25 43 53 / 4%);
+  --app-font-body: 1rem;
+  --app-font-small: 0.875rem;
+  --app-font-card: 1.15rem;
+  --app-font-heading: clamp(1.6rem, 3vw, 2rem);
+  --app-line-height: 1.65;
+  --app-content-width: 72rem;
+  --app-reading-width: 66ch;
+  --app-menu-width: 19rem;
+  --app-page-padding: clamp(1rem, 3vw, 2.5rem);
+}

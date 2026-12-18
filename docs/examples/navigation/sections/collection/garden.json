@@ -1,0 +1,15 @@
+{
+  "title": "Garden room",
+  "icon": "leaf-outline",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "The garden room"
+    },
+    {
+      "type": "paragraph",
+      "text": "Look for patterns in the shapes of leaves and seeds."
+    }
+  ]
+}

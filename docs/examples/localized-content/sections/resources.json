@@ -1,0 +1,78 @@
+{
+  "title": {
+    "en": "Resources",
+    "fr": "Ressources",
+    "de": "Ressourcen"
+  },
+  "image": {
+    "en": "images/en/solar-system.svg",
+    "fr": "images/fr/solar-system.svg",
+    "de": "images/de/solar-system.svg"
+  },
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "Keep reading",
+        "fr": "Poursuivre la lecture",
+        "de": "Weiterlesen"
+      }
+    },
+    {
+      "type": "button",
+      "text": {
+        "en": "Open the visitor guide",
+        "fr": "Ouvrir le guide de visite",
+        "de": "Besucherleitfaden öffnen"
+      },
+      "ariaLabel": {
+        "en": "Open the visitor guide online",
+        "fr": "Ouvrir le guide de visite en ligne",
+        "de": "Besucherleitfaden online öffnen"
+      },
+      "action": {
+        "type": "external",
+        "target": {
+          "en": "https://example.org/en/guide",
+          "fr": "https://example.org/fr/guide",
+          "de": "https://example.org/de/guide"
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Read ",
+                "fr": "Consultez ",
+                "de": "Lesen Sie "
+              }
+            },
+            {
+              "text": {
+                "en": "the visitor guide",
+                "fr": "le guide de visite",
+                "de": "den Besucherleitfaden"
+              },
+              "action": {
+                "type": "external",
+                "target": {
+                  "en": "https://example.org/en/guide",
+                  "fr": "https://example.org/fr/guide",
+                  "de": "https://example.org/de/guide"
+                }
+              }
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

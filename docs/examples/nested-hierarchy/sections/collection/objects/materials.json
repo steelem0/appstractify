@@ -1,0 +1,14 @@
+{
+  "title": "Materials",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Materials"
+    },
+    {
+      "type": "paragraph",
+      "text": "Compare the materials used to make each object."
+    }
+  ]
+}

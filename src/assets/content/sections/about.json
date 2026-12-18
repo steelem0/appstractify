@@ -1,0 +1,59 @@
+{
+  "title": {
+    "en": "About",
+    "fr": "À propos"
+  },
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "An application made of content",
+        "fr": "Une application composée de contenu"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "This demonstration belongs to Appstractify, an independent framework for building applications from structured content. Replace the JSON and local assets to tell a different story.",
+        "fr": "Cette démonstration fait partie d’Appstractify, un cadre indépendant pour créer des applications à partir de contenu structuré. Remplacez les fichiers JSON et les ressources locales pour raconter une autre histoire."
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The original schematic illustrations and demonstration text were created for this project. They use no employer-owned material or third-party imagery.",
+        "fr": "Les illustrations schématiques et les textes originaux ont été créés pour ce projet. Ils n’utilisent aucun contenu appartenant à un employeur ni aucune image de tiers."
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/orbit.svg",
+      "decorative": true,
+      "alt": ""
+    },
+    {
+      "type": "paragraph",
+      "sentences": [
+        {
+          "text": {
+            "en": "Accessibility is an ongoing practice.",
+            "fr": "L’accessibilité est une pratique continue."
+          }
+        },
+        {
+          "text": {
+            "en": "Keyboard, screen reader and device checks remain essential.",
+            "fr": "Les vérifications au clavier, avec un lecteur d’écran et sur appareil restent essentielles."
+          },
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "icon": "information-circle-outline",
+  "description": {
+    "en": "Learn how structured content makes this application possible.",
+    "fr": "Découvrez comment le contenu structuré rend cette application possible."
+  }
+}

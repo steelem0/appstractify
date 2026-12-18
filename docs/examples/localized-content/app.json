@@ -1,0 +1,145 @@
+{
+  "name": {
+    "en": "A multilingual guide",
+    "fr": "Un guide multilingue",
+    "de": "Ein mehrsprachiger Leitfaden"
+  },
+  "version": "1.0.0",
+  "languages": [
+    "en",
+    "fr",
+    "de"
+  ],
+  "defaultLanguage": "en",
+  "logo": {
+    "en": "images/brand-en.svg",
+    "fr": "images/brand-fr.svg",
+    "de": "images/brand-de.svg"
+  },
+  "ui": {
+    "openMenu": {
+      "en": "Open navigation menu",
+      "fr": "Ouvrir le menu de navigation",
+      "de": "Navigationsmenü öffnen"
+    },
+    "closeMenu": {
+      "en": "Close navigation menu",
+      "fr": "Fermer le menu de navigation",
+      "de": "Navigationsmenü schließen"
+    },
+    "back": {
+      "en": "Back",
+      "fr": "Retour",
+      "de": "Zurück"
+    },
+    "overview": {
+      "en": "Overview",
+      "fr": "Vue d’ensemble",
+      "de": "Übersicht"
+    },
+    "subsections": {
+      "en": "Subsections",
+      "fr": "Sous-sections",
+      "de": "Unterabschnitte"
+    },
+    "exploreSections": {
+      "en": "Explore sections",
+      "fr": "Explorer les sections",
+      "de": "Abschnitte erkunden"
+    },
+    "exploreChildren": {
+      "en": "Explore subsections",
+      "fr": "Explorer les sous-sections",
+      "de": "Unterabschnitte erkunden"
+    },
+    "noSections": {
+      "en": "No sections to display.",
+      "fr": "Aucune section à afficher.",
+      "de": "Keine Abschnitte vorhanden."
+    },
+    "navigation": {
+      "en": "Sections",
+      "fr": "Sections",
+      "de": "Abschnitte"
+    },
+    "language": {
+      "en": "Language",
+      "fr": "Langue",
+      "de": "Sprache"
+    },
+    "skip": {
+      "en": "Skip to content",
+      "fr": "Aller au contenu",
+      "de": "Zum Inhalt springen"
+    },
+    "loading": {
+      "en": "Loading application…",
+      "fr": "Chargement de l’application…",
+      "de": "Anwendung wird geladen…"
+    },
+    "configurationError": {
+      "en": "Application configuration could not be loaded.",
+      "fr": "Impossible de charger la configuration.",
+      "de": "Die Anwendung konnte nicht geladen werden."
+    },
+    "unavailable": {
+      "en": "Content unavailable",
+      "fr": "Contenu indisponible",
+      "de": "Inhalt nicht verfügbar"
+    },
+    "notFound": {
+      "en": "Page not found",
+      "fr": "Page introuvable",
+      "de": "Seite nicht gefunden"
+    },
+    "returnHome": {
+      "en": "Return to the first section",
+      "fr": "Retour à la première section",
+      "de": "Zum ersten Abschnitt zurückkehren"
+    },
+    "diagnostics": {
+      "en": "Content diagnostics",
+      "fr": "Diagnostics du contenu",
+      "de": "Inhaltsdiagnose"
+    },
+    "imageUnavailable": {
+      "en": "Image unavailable",
+      "fr": "Image indisponible",
+      "de": "Bild nicht verfügbar"
+    },
+    "viewImage": {
+      "en": "Open image viewer",
+      "fr": "Ouvrir la visionneuse",
+      "de": "Bildansicht öffnen"
+    },
+    "close": {
+      "en": "Close image viewer",
+      "fr": "Fermer la visionneuse",
+      "de": "Bildansicht schließen"
+    },
+    "zoomIn": {
+      "en": "Zoom in",
+      "fr": "Agrandir",
+      "de": "Vergrößern"
+    },
+    "zoomOut": {
+      "en": "Zoom out",
+      "fr": "Réduire",
+      "de": "Verkleinern"
+    },
+    "viewer": {
+      "en": "Image viewer",
+      "fr": "Visionneuse",
+      "de": "Bildansicht"
+    },
+    "invalidAction": {
+      "en": "Destination unavailable",
+      "fr": "Destination indisponible",
+      "de": "Ziel nicht verfügbar"
+    }
+  },
+  "sections": [
+    "home",
+    "resources"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "title": {
+    "en": "Home",
+    "fr": "Accueil"
+  },
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "A small window on a vast universe",
+        "fr": "Une fenêtre sur un vaste univers"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Start close to home. Follow a path from our Solar System to two neighbouring worlds, then choose a question to explore.",
+        "fr": "Commençons près de chez nous. Parcourez le Système solaire, découvrez deux mondes voisins, puis choisissez une question à explorer."
+      }
+    },
+    {
+      "type": "section-menu",
+      "source": "root",
+      "layout": "cards",
+      "showIcons": true,
+      "showDescriptions": true
+    },
+    {
+      "type": "container",
+      "ariaLabel": {
+        "en": "Begin your exploration",
+        "fr": "Commencer l’exploration"
+      },
+      "children": [
+        {
+          "type": "card",
+          "title": {
+            "en": "Two worlds, many questions",
+            "fr": "Deux mondes, beaucoup de questions"
+          },
+          "children": [
+            {
+              "type": "paragraph",
+              "text": {
+                "en": "What makes Earth a home for life? What could the rocks of Mars tell us about its past?",
+                "fr": "Qu’est-ce qui rend la Terre habitable ? Que pourraient nous apprendre les roches de Mars sur son passé ?"
+              }
+            },
+            {
+              "type": "card",
+              "title": {
+                "en": "Follow your curiosity",
+                "fr": "Suivez votre curiosité"
+              },
+              "children": [
+                {
+                  "type": "paragraph",
+                  "text": {
+                    "en": "Every section is a JSON file. The navigation reflects the same family tree that connects the files.",
+                    "fr": "Chaque section est un fichier JSON. La navigation reflète l’arborescence qui relie ces fichiers."
+                  }
+                },
+                {
+                  "type": "button",
+                  "text": {
+                    "en": "Explore the Solar System",
+                    "fr": "Explorer le Système solaire"
+                  },
+                  "action": {
+                    "type": "navigate",
+                    "target": "/solar-system"
+                  },
+                  "icon": "arrow-forward-outline",
+                  "iconPosition": "end"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "paragraph",
+      "sentences": [
+        {
+          "text": {
+            "en": "Read in English or French.",
+            "fr": "Lisez en anglais ou en français."
+          }
+        },
+        {
+          "text": {
+            "en": "Your place in the journey stays the same when you switch languages.",
+            "fr": "Votre position dans le parcours est conservée lorsque vous changez de langue."
+          },
+          "bold": true
+        }
+      ]
+    }
+  ],
+  "icon": "home-outline",
+  "description": {
+    "en": "A starting point for your next discovery.",
+    "fr": "Un point de départ pour votre prochaine découverte."
+  }
+}

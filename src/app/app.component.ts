@@ -1,11 +1,12 @@
-import { Component } from '@angular/core';
-import { IonApp, IonRouterOutlet } from '@ionic/angular';
+import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { IonApp } from '@ionic/angular';
+
+import { ApplicationShellComponent } from './engine/application-shell/application-shell.component';
 
 @Component({
   selector: 'app-root',
-  templateUrl: 'app.component.html',
-  imports: [IonApp, IonRouterOutlet],
+  changeDetection: ChangeDetectionStrategy.OnPush,
+  imports: [IonApp, ApplicationShellComponent],
+  template: '<ion-app><app-application-shell /></ion-app>',
 })
-export class AppComponent {
-  constructor() {}
-}
+export class AppComponent {}

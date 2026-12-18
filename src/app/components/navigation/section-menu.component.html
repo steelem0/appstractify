@@ -1,0 +1,76 @@
+<nav
+  [attr.lang]="
+    node().definition.ariaLabel
+      ? localization.resolve(node().definition.ariaLabel).language
+      : localization.uiLanguage(node().definition.source === 'root' ? 'exploreSections' : 'exploreChildren')
+  "
+  class="section-menu"
+  [attr.aria-label]="label()"
+  [attr.data-layout]="layout()"
+>
+  @if (!items().length) {
+    <p class="empty-menu">{{ localization.ui('noSections') }}</p>
+  } @else if (layout() === 'list') {
+    <ion-list class="section-menu-list" lines="full">
+      @for (section of items(); track section.path) {
+        <ion-item
+          [appLocalizedLanguage]="section.title"
+          [routerLink]="section.path"
+          [detail]="true"
+          [attr.aria-label]="section.title | localize: localization.language()"
+        >
+          @if (node().definition.showIcons !== false) {
+            <app-content-icon slot="start" [name]="section.icon" />
+          }
+          <ion-label class="ion-text-wrap">
+            <span class="destination-title">{{ section.title | localize: localization.language() }}</span>
+            @if (node().definition.showDescriptions !== false && section.description) {
+              <p [appLocalizedLanguage]="section.description">
+                {{ section.description | localize: localization.language() }}
+              </p>
+            }
+          </ion-label>
+        </ion-item>
+      }
+    </ion-list>
+  } @else {
+    <ion-grid class="section-menu-grid">
+      <ion-row>
+        @for (section of items(); track section.path) {
+          <ion-col size="12" [sizeSm]="layout() === 'grid' ? '6' : '12'" [sizeMd]="layout() === 'grid' ? '4' : '6'">
+            <a
+              [appLocalizedLanguage]="section.title"
+              class="section-card-link"
+              [routerLink]="section.path"
+              [attr.aria-label]="section.title | localize: localization.language()"
+            >
+              <ion-card class="section-card" [class.compact-card]="layout() === 'grid'">
+                @if (section.image; as image) {
+                  @if (imagePath(image); as src) {
+                    <img class="section-card-image" [src]="src" alt="" loading="lazy" (error)="imageFailed(image)" />
+                  }
+                }
+                <ion-card-content>
+                  <div class="section-card-topline">
+                    @if (node().definition.showIcons !== false) {
+                      <app-content-icon class="destination-icon" [name]="section.icon" />
+                    }
+                    <app-content-icon class="destination-arrow" name="arrow-forward-outline" />
+                  </div>
+                  <p class="destination-title" [appLocalizedLanguage]="section.title">
+                    {{ section.title | localize: localization.language() }}
+                  </p>
+                  @if (node().definition.showDescriptions !== false && section.description) {
+                    <p class="destination-description" [appLocalizedLanguage]="section.description">
+                      {{ section.description | localize: localization.language() }}
+                    </p>
+                  }
+                </ion-card-content>
+              </ion-card>
+            </a>
+          </ion-col>
+        }
+      </ion-row>
+    </ion-grid>
+  }
+</nav>

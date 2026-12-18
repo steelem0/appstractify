@@ -1,0 +1,52 @@
+{
+  "title": {
+    "en": "Visit",
+    "fr": "Visite"
+  },
+  "icon": "map-outline",
+  "description": {
+    "en": "Read the room plan before you arrive.",
+    "fr": "Consultez le plan des salles avant votre arrivée."
+  },
+  "image": "images/venue-plan.svg",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "Plan your visit",
+        "fr": "Préparer votre visite"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "This illustrative plan connects three rooms in a straight line. Replace it with accurate information for your venue.",
+        "fr": "Ce plan illustratif relie trois salles en ligne droite. Remplacez-le par les renseignements de votre établissement."
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/venue-plan.svg",
+      "alt": {
+        "en": "Three rooms labeled A, B and C are connected from left to right.",
+        "fr": "Trois salles nommées A, B et C sont reliées de gauche à droite."
+      },
+      "caption": {
+        "en": "An original schematic plan for this fictional example.",
+        "fr": "Plan schématique original pour cet exemple fictif."
+      }
+    },
+    {
+      "type": "paragraph",
+      "sentences": [
+        {
+          "text": {
+            "en": "Room A is followed by room B, then room C.",
+            "fr": "La salle A mène à la salle B, puis à la salle C."
+          }
+        }
+      ]
+    }
+  ]
+}

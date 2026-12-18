@@ -1,0 +1,56 @@
+@switch (node().definition.level ?? 2) {
+  @case (1) {
+    <h1
+      [appLocalizedLanguage]="node().definition.ariaLabel ?? node().definition.text"
+      [textContent]="node().definition.text | localize: localization.language()"
+      [attr.aria-label]="
+        node().definition.ariaLabel ? (node().definition.ariaLabel | localize: localization.language()) : null
+      "
+    ></h1>
+  }
+  @case (2) {
+    <h2
+      [appLocalizedLanguage]="node().definition.ariaLabel ?? node().definition.text"
+      [textContent]="node().definition.text | localize: localization.language()"
+      [attr.aria-label]="
+        node().definition.ariaLabel ? (node().definition.ariaLabel | localize: localization.language()) : null
+      "
+    ></h2>
+  }
+  @case (3) {
+    <h3
+      [appLocalizedLanguage]="node().definition.ariaLabel ?? node().definition.text"
+      [textContent]="node().definition.text | localize: localization.language()"
+      [attr.aria-label]="
+        node().definition.ariaLabel ? (node().definition.ariaLabel | localize: localization.language()) : null
+      "
+    ></h3>
+  }
+  @case (4) {
+    <h4
+      [appLocalizedLanguage]="node().definition.ariaLabel ?? node().definition.text"
+      [textContent]="node().definition.text | localize: localization.language()"
+      [attr.aria-label]="
+        node().definition.ariaLabel ? (node().definition.ariaLabel | localize: localization.language()) : null
+      "
+    ></h4>
+  }
+  @case (5) {
+    <h5
+      [appLocalizedLanguage]="node().definition.ariaLabel ?? node().definition.text"
+      [textContent]="node().definition.text | localize: localization.language()"
+      [attr.aria-label]="
+        node().definition.ariaLabel ? (node().definition.ariaLabel | localize: localization.language()) : null
+      "
+    ></h5>
+  }
+  @case (6) {
+    <h6
+      [appLocalizedLanguage]="node().definition.ariaLabel ?? node().definition.text"
+      [textContent]="node().definition.text | localize: localization.language()"
+      [attr.aria-label]="
+        node().definition.ariaLabel ? (node().definition.ariaLabel | localize: localization.language()) : null
+      "
+    ></h6>
+  }
+}

@@ -1,0 +1,66 @@
+<ng-container *ngTemplateOutlet="bold" />
+<ng-template #bold>
+  @if (part().bold) {
+    <strong><ng-container *ngTemplateOutlet="italic" /></strong>
+  } @else {
+    <ng-container *ngTemplateOutlet="italic" />
+  }
+</ng-template>
+<ng-template #italic>
+  @if (part().italic) {
+    <em><ng-container *ngTemplateOutlet="underline" /></em>
+  } @else {
+    <ng-container *ngTemplateOutlet="underline" />
+  }
+</ng-template>
+<ng-template #underline>
+  @if (part().underline) {
+    <u><ng-container *ngTemplateOutlet="strikethrough" /></u>
+  } @else {
+    <ng-container *ngTemplateOutlet="strikethrough" />
+  }
+</ng-template>
+<ng-template #strikethrough>
+  @if (part().strikethrough) {
+    <s><ng-container *ngTemplateOutlet="superscript" /></s>
+  } @else {
+    <ng-container *ngTemplateOutlet="superscript" />
+  }
+</ng-template>
+<ng-template #superscript>
+  @if (part().superscript) {
+    <sup><ng-container *ngTemplateOutlet="subscript" /></sup>
+  } @else {
+    <ng-container *ngTemplateOutlet="subscript" />
+  }
+</ng-template>
+<ng-template #subscript>
+  @if (part().subscript) {
+    <sub><ng-container *ngTemplateOutlet="actionContent" /></sub>
+  } @else {
+    <ng-container *ngTemplateOutlet="actionContent" />
+  }
+</ng-template>
+<ng-template #actionContent>
+  @if (action(); as action) {
+    <app-action-link
+      [action]="action"
+      [textLanguage]="part().text"
+      [ariaLabel]="ariaLabel()"
+      [source]="source()"
+      [path]="path() + '.action.target'"
+      ><ng-container *ngTemplateOutlet="content"
+    /></app-action-link>
+  } @else {
+    <ng-container *ngTemplateOutlet="content" />
+  }
+</ng-template>
+<ng-template #content>
+  @if (part().fragments; as fragments) {
+    @for (fragment of fragments; track $index) {
+      <app-formatted-text [part]="fragment" [source]="source()" [path]="path() + '.fragments[' + $index + ']'" />
+    }
+  } @else {
+    <span [appLocalizedLanguage]="part().text" [textContent]="part().text | localize: localization.language()"></span>
+  }
+</ng-template>

@@ -1,8 +1,6 @@
 {
   "name": "Appstractify",
   "version": "0.0.1",
-  "author": "Ionic Framework",
-  "homepage": "https://ionicframework.com/",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
@@ -16,7 +14,8 @@
     "test": "npm run test:unit && npm run test:e2e",
     "test:unit": "ng test --no-watch",
     "test:unit:watch": "ng test --watch",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "docs:check": "tsc -p tsconfig.docs.json && node --import ./scripts/register-typescript.mts scripts/check-docs.mts"
   },
   "private": true,
   "dependencies": {
@@ -32,6 +31,7 @@
     "@capacitor/keyboard": "9.0.0",
     "@capacitor/status-bar": "9.0.2",
     "@ionic/angular": "^9.0.0",
+    "ajv": "^8.20.0",
     "ionicons": "^8.1.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0"
@@ -56,5 +56,8 @@
     "vitest": "^5.1.0"
   },
   "prettier": "@ionic/prettier-config",
-  "description": "An Ionic project"
+  "description": "An accessibility-first, bilingual application framework driven by JSON content.",
+  "engines": {
+    "node": "^24.15.0 || >=26.0.0"
+  }
 }

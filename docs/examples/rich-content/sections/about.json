@@ -1,0 +1,22 @@
+{
+  "title": "About",
+  "icon": "information-circle-outline",
+  "description": "Learn how to use this guide.",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "About this guide"
+    },
+    {
+      "type": "paragraph",
+      "text": "This museum is fictional. The sample text and diagrams are teaching material, not operating information for a real venue."
+    },
+    {
+      "type": "image",
+      "src": "images/museum-mark.svg",
+      "decorative": true,
+      "alt": ""
+    }
+  ]
+}

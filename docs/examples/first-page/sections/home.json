@@ -1,0 +1,14 @@
+{
+  "title": "Welcome",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Welcome"
+    },
+    {
+      "type": "paragraph",
+      "text": "This is my first application."
+    }
+  ]
+}

@@ -1,37 +1,471 @@
-/*
- * App Global CSS
- * ----------------------------------------------------------------------------
- * Put style rules here that you want to apply globally. These styles are for
- * the entire app and not just one component. Additionally, this file can be
- * used as an entry point to import other CSS/Sass files to be included in the
- * output CSS.
- * For more information on global stylesheets, visit the documentation:
- * https://ionicframework.com/docs/layout/global-stylesheets
- */
+@import '@ionic/angular/css/core.css';
+@import '@ionic/angular/css/normalize.css';
+@import '@ionic/angular/css/structure.css';
+@import '@ionic/angular/css/typography.css';
+@import '@ionic/angular/css/display.css';
 
-/* Core CSS required for Ionic components to work properly */
-@import "@ionic/angular/css/core.css";
+* {
+  box-sizing: border-box;
+}
+body {
+  line-height: var(--app-line-height);
+}
+a {
+  color: var(--ion-color-primary);
+  text-underline-offset: 0.2em;
+}
+a:hover {
+  text-decoration-thickness: 0.15em;
+}
+button {
+  font: inherit;
+  min-height: 2.75rem;
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+}
+:focus-visible {
+  outline: 3px solid var(--app-focus);
+  outline-offset: 4px;
+}
+ion-button::part(native):focus-visible,
+ion-item::part(native):focus-visible {
+  outline: 3px solid var(--app-focus);
+  outline-offset: -3px;
+}
+ion-split-pane {
+  --side-width: var(--app-menu-width);
+  --side-min-width: var(--app-menu-width);
+  --border: 1px solid var(--app-border);
+}
+ion-menu {
+  --width: var(--app-menu-width);
+  --max-width: calc(100vw - var(--app-space-6));
+  --background: var(--app-surface);
+}
+ion-menu ion-content {
+  --background: var(--app-surface);
+}
+ion-toolbar {
+  --background: var(--app-surface);
+  --border-color: var(--app-border);
+  --color: var(--ion-text-color);
+}
+.shell-toolbar {
+  border-bottom: 1px solid var(--app-border);
+  --padding-start: var(--app-space-2);
+  --padding-end: var(--app-space-2);
+}
+ion-title {
+  font-size: var(--app-font-card);
+  font-weight: 650;
+}
+ion-buttons app-content-icon {
+  font-size: 1.35rem;
+}
+.language-switch {
+  max-inline-size: 50vw;
+  overflow-x: auto;
+  margin-inline-end: var(--app-space-2);
+}
+.language-switch ion-button {
+  --border-radius: var(--app-radius);
+  font-size: var(--app-font-small);
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+}
+.menu-toolbar {
+  --padding-top: var(--app-space-4);
+  --padding-bottom: var(--app-space-4);
+}
+.menu-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--app-space-3);
+  padding-inline: var(--app-space-5);
+}
+.menu-brand p {
+  margin: 0;
+  font-weight: 700;
+  font-size: var(--app-font-card);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.menu-brand img {
+  width: 2.5rem;
+  height: 2.5rem;
+  object-fit: contain;
+  flex: none;
+}
+.brand-icon {
+  padding: var(--app-space-3);
+  border-radius: var(--app-radius);
+  background: var(--app-surface-subtle);
+  color: var(--ion-color-primary);
+  font-size: 1.4rem;
+}
+.shell-main {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+}
+.shell-main:focus {
+  outline: none;
+}
+.shell-main:focus-visible {
+  outline: 3px solid var(--app-focus);
+  outline-offset: -3px;
+}
+.section-body {
+  width: 100%;
+  max-width: var(--app-content-width);
+  margin-inline: auto;
+  padding: var(--app-page-padding);
+  padding-bottom: max(var(--app-space-7), env(safe-area-inset-bottom));
+  overflow-wrap: anywhere;
+}
+.section-body article > app-component-renderer > app-paragraph p,
+.section-body article > h1 {
+  max-width: var(--app-reading-width);
+}
+.side-navigation {
+  padding: var(--app-space-2) var(--app-space-3) var(--app-space-5);
+}
+.side-navigation-list {
+  padding: 0;
+  background: transparent;
+}
+.side-navigation ion-item {
+  --background: transparent;
+  --min-height: 3.5rem;
+  --padding-start: var(--app-space-3);
+  --padding-end: var(--app-space-3);
+  --inner-padding-end: var(--app-space-2);
+  --border-radius: var(--app-radius);
+  margin-block: var(--app-space-1);
+  font-size: var(--app-font-body);
+}
+.side-navigation ion-label {
+  margin-block: var(--app-space-3);
+}
+.side-navigation-link {
+  display: block;
+  text-decoration: none;
+  border-radius: var(--app-radius);
+}
+.side-navigation-title {
+  font-weight: 600;
+}
+.side-navigation ion-label p,
+.overview-label {
+  color: var(--app-muted);
+  font-size: var(--app-font-small);
+  line-height: 1.45;
+  white-space: normal;
+}
+.side-navigation app-content-icon {
+  font-size: 1.3rem;
+  color: var(--ion-color-primary);
+  margin-inline-end: var(--app-space-3);
+}
+.side-navigation .active-destination {
+  --background: var(--app-surface-subtle);
+  --color: var(--ion-color-primary);
+  font-weight: 650;
+}
+.side-navigation .active-branch {
+  --color: var(--ion-color-primary);
+}
+.side-navigation-children {
+  margin-inline-start: var(--app-space-3);
+  padding-inline-start: var(--app-space-2);
+  border-inline-start: 1px solid var(--app-border);
+}
+/* Each nested group uses a small fixed inset instead of widening every item. */
+.side-navigation-children .side-navigation-children {
+  margin-inline-start: var(--app-space-1);
+  padding-inline-start: var(--app-space-1);
+}
+.skip-link {
+  position: fixed;
+  top: max(var(--app-space-2), env(safe-area-inset-top));
+  left: var(--app-space-2);
+  z-index: 10000;
+  background: var(--app-surface);
+  padding: var(--app-space-3);
+  border-radius: var(--app-radius);
+  transform: translateY(-200%);
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--ion-color-dark);
+  line-height: 1.25;
+  font-weight: 700;
+}
+h1 {
+  font-size: var(--app-font-heading);
+  margin-block: var(--app-space-2) var(--app-space-4);
+  letter-spacing: -0.02em;
+}
+h2 {
+  font-size: 1.5rem;
+}
+p {
+  font-size: var(--app-font-body);
+}
+ion-card {
+  margin: var(--app-space-5) 0;
+  border-radius: var(--app-card-radius);
+  border: 1px solid var(--app-border);
+  box-shadow: var(--app-card-shadow);
+  --background: var(--app-surface);
+  --color: var(--ion-text-color);
+}
+ion-card-content {
+  font-size: var(--app-font-body);
+  line-height: var(--app-line-height);
+}
+ion-card-header .card-title {
+  margin: 0;
+  font-size: var(--app-font-card);
+  font-weight: 650;
+  color: var(--ion-color-dark);
+}
+.component-container {
+  margin-block: var(--app-space-5);
+}
+.content-button {
+  font-size: var(--app-font-body);
+  min-height: 2.75rem;
+  max-width: 100%;
+  margin-block: var(--app-space-3);
+  --border-radius: var(--app-radius);
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  white-space: normal;
+}
+.content-button app-content-icon {
+  font-size: 1.15em;
+}
+.content-button app-content-icon[slot='start'] {
+  margin-inline-end: var(--app-space-2);
+}
+.content-button app-content-icon[slot='end'] {
+  margin-inline-start: var(--app-space-2);
+}
+app-link {
+  display: block;
+  margin-block: var(--app-space-3);
+}
+.section-menu {
+  margin-block: var(--app-space-5) var(--app-space-6);
+}
+.section-menu-grid {
+  --ion-grid-padding: 0;
+  --ion-grid-column-padding: var(--app-space-2);
+  margin-inline: calc(-1 * var(--app-space-2));
+}
+.section-menu-grid ion-col {
+  display: flex;
+}
+.section-card-link {
+  display: flex;
+  width: 100%;
+  text-decoration: none;
+  border-radius: var(--app-card-radius);
+}
+.section-card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0;
+}
+.section-card-link:hover .section-card {
+  border-color: var(--ion-color-primary);
+}
+.section-card-image {
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+  background: var(--app-surface-subtle);
+}
+.section-card ion-card-content {
+  padding: var(--app-space-5);
+}
+.section-card-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--app-space-5);
+}
+.destination-icon {
+  font-size: 1.6rem;
+  color: var(--ion-color-primary);
+  padding: var(--app-space-3);
+  background: var(--app-surface-subtle);
+  border-radius: var(--app-radius);
+}
+.destination-arrow {
+  font-size: 1.3rem;
+  margin-inline-start: auto;
+  color: var(--ion-color-primary);
+}
+.section-card .destination-title {
+  font-size: var(--app-font-card);
+  font-weight: 700;
+  margin-bottom: var(--app-space-2);
+  line-height: 1.4;
+}
+.section-card .destination-description {
+  color: var(--app-muted);
+  font-size: var(--app-font-body);
+  line-height: 1.55;
+  margin: 0;
+}
+.compact-card .section-card-topline {
+  margin-bottom: var(--app-space-3);
+}
+.compact-card .destination-icon {
+  font-size: 1.25rem;
+}
+.section-menu-list {
+  background: var(--app-surface);
+  border: 1px solid var(--app-border);
+  border-radius: var(--app-card-radius);
+  overflow: hidden;
+}
+.section-menu-list ion-item {
+  --background: var(--app-surface);
+  --padding-start: var(--app-space-5);
+  --min-height: 4.5rem;
+}
+.section-menu-list app-content-icon {
+  font-size: 1.5rem;
+  color: var(--ion-color-primary);
+}
+.section-menu-list .destination-title {
+  font-weight: 650;
+}
+.section-menu-list ion-label p,
+.empty-menu {
+  color: var(--app-muted);
+  line-height: 1.55;
+  white-space: normal;
+}
+figure {
+  margin: var(--app-space-5) 0;
+  max-width: var(--app-reading-width);
+}
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+figure img {
+  width: 100%;
+}
+figcaption {
+  margin-top: var(--app-space-3);
+  font-size: var(--app-font-small);
+  color: var(--app-muted);
+}
+.image-trigger {
+  display: block;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  width: 100%;
+  border-radius: var(--app-card-radius);
+  overflow: hidden;
+}
+hr {
+  border: 0;
+  border-top: 1px solid var(--app-border);
+  margin-block: var(--app-space-6);
+}
+.content-error {
+  color: var(--app-error);
+}
+.diagnostics {
+  border: 1px solid var(--app-error);
+  background: var(--app-surface);
+  border-radius: var(--app-radius);
+  padding: var(--app-space-4);
+  margin-block: var(--app-space-6);
+  max-width: var(--app-reading-width);
+}
+.diagnostics summary {
+  cursor: pointer;
+  padding-block: var(--app-space-2);
+}
+.diagnostics li {
+  margin-block: var(--app-space-4);
+}
+.image-viewer {
+  width: 100vw;
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  padding: max(var(--app-space-4), env(safe-area-inset-top)) max(var(--app-space-4), env(safe-area-inset-right))
+    max(var(--app-space-4), env(safe-area-inset-bottom)) max(var(--app-space-4), env(safe-area-inset-left));
+  border: 0;
+  background: var(--app-surface);
+  color: var(--ion-text-color);
+}
+.image-viewer[open] {
+  display: flex;
+  flex-direction: column;
+}
+.image-viewer::backdrop {
+  background: var(--ion-color-dark);
+}
+.viewer-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--app-space-2);
+  align-items: center;
+  padding-bottom: var(--app-space-4);
+}
+.viewer-toolbar button {
+  border: 1px solid var(--ion-color-primary);
+  border-radius: var(--app-radius);
+  padding: var(--app-space-2) var(--app-space-3);
+  background: var(--app-surface);
+  color: var(--ion-color-primary);
+}
+.viewer-viewport {
+  overflow: auto;
+  flex: 1;
+  min-height: 0;
+}
+.viewer-viewport img {
+  max-width: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
 
-/* Basic CSS for apps built with Ionic */
-@import "@ionic/angular/css/normalize.css";
-@import "@ionic/angular/css/structure.css";
-@import "@ionic/angular/css/typography.css";
-@import "@ionic/angular/css/display.css";
-
-/* Optional CSS utils that can be commented out */
-@import "@ionic/angular/css/padding.css";
-@import "@ionic/angular/css/float-elements.css";
-@import "@ionic/angular/css/text-alignment.css";
-@import "@ionic/angular/css/text-transformation.css";
-@import "@ionic/angular/css/flex-utils.css";
-
-/**
- * Ionic Dark Mode
- * -----------------------------------------------------
- * For more info, please see:
- * https://ionicframework.com/docs/theming/dark-mode
- */
-
-/* @import "@ionic/angular/css/palettes/dark.always.css"; */
-/* @import "@ionic/angular/css/palettes/dark.class.css"; */
-@import '@ionic/angular/css/palettes/dark.system.css';
+/* Pale fill colours need a darker ink when used on a transparent button. */
+.content-button.ion-color-warning:not(.button-solid) {
+  --ion-color-base: var(--app-warning-ink);
+}
+.content-button.ion-color-light:not(.button-solid) {
+  --ion-color-base: var(--ion-color-dark);
+}

@@ -1,0 +1,96 @@
+{
+  "title": "Home",
+  "icon": "home-outline",
+  "description": "Begin your visit.",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Stories connect us"
+    },
+    {
+      "type": "paragraph",
+      "text": "Choose a room, look closely, and follow a question."
+    },
+    {
+      "type": "section-menu",
+      "source": "root",
+      "layout": "cards"
+    },
+    {
+      "type": "container",
+      "ariaLabel": "Plan your visit",
+      "children": [
+        {
+          "type": "card",
+          "title": "Before you arrive",
+          "children": [
+            {
+              "type": "heading",
+              "level": 2,
+              "text": "Make a plan"
+            },
+            {
+              "type": "paragraph",
+              "sentences": [
+                {
+                  "text": "Every object has a story."
+                },
+                {
+                  "fragments": [
+                    {
+                      "text": "Start with "
+                    },
+                    {
+                      "text": "one question",
+                      "bold": true
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "button",
+              "text": "Plan your visit",
+              "action": {
+                "type": "navigate",
+                "target": "/visit"
+              },
+              "icon": "arrow-forward-outline",
+              "iconPosition": "end",
+              "expand": "block"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "paragraph",
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": "Continue with the "
+            },
+            {
+              "text": "visitor resources",
+              "action": {
+                "type": "navigate",
+                "target": "/resources"
+              }
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+<ion-list class="side-navigation-list" lines="none">
+  @for (section of sections(); track section.path) {
+    @if (section.sections.length) {
+      <ion-accordion-group [multiple]="true" [value]="expanded()" (ionChange)="expansionChanged($event, section.path)">
+        <ion-accordion [value]="section.path">
+          <ion-item
+            [appLocalizedLanguage]="section.title"
+            slot="header"
+            [class.active-branch]="
+              navigation.path() === section.path || navigation.path().startsWith(section.path + '/')
+            "
+            [attr.aria-label]="
+              (section.title | localize: localization.language()) +
+              ' — ' +
+              localization.ui('subsections', localization.resolve(section.title).language ?? localization.language())
+            "
+          >
+            <app-content-icon slot="start" [name]="section.icon" />
+            <ion-label class="ion-text-wrap">
+              <span class="side-navigation-title">{{ section.title | localize: localization.language() }}</span>
+              @if (section.description) {
+                <p [appLocalizedLanguage]="section.description">
+                  {{ section.description | localize: localization.language() }}
+                </p>
+              }
+            </ion-label>
+          </ion-item>
+          <div slot="content" class="side-navigation-children">
+            <ion-menu-toggle menu="section-navigation" [autoHide]="false">
+              <a
+                [appLocalizedLanguage]="section.title"
+                class="side-navigation-link"
+                [routerLink]="section.path"
+                [attr.aria-current]="navigation.path() === section.path ? 'page' : null"
+                [attr.aria-label]="section.title | localize: localization.language()"
+              >
+                <ion-item [detail]="false" [class.active-destination]="navigation.path() === section.path">
+                  <app-content-icon slot="start" [name]="section.icon" />
+                  <ion-label class="ion-text-wrap"
+                    >{{ section.title | localize: localization.language() }}
+                    <span class="overview-label" [attr.lang]="localization.uiLanguage('overview')"
+                      >— {{ localization.ui('overview') }}</span
+                    ></ion-label
+                  >
+                </ion-item></a
+              >
+            </ion-menu-toggle>
+            <app-section-navigation [sections]="section.sections" />
+          </div>
+        </ion-accordion>
+      </ion-accordion-group>
+    } @else {
+      <ion-menu-toggle menu="section-navigation" [autoHide]="false">
+        <a
+          [appLocalizedLanguage]="section.title"
+          class="side-navigation-link"
+          [routerLink]="section.path"
+          [attr.aria-current]="navigation.path() === section.path ? 'page' : null"
+          [attr.aria-label]="section.title | localize: localization.language()"
+        >
+          <ion-item [detail]="false" [class.active-destination]="navigation.path() === section.path">
+            <app-content-icon slot="start" [name]="section.icon" />
+            <ion-label class="ion-text-wrap">
+              <span class="side-navigation-title">{{ section.title | localize: localization.language() }}</span>
+              @if (section.description) {
+                <p [appLocalizedLanguage]="section.description">
+                  {{ section.description | localize: localization.language() }}
+                </p>
+              }
+            </ion-label>
+          </ion-item></a
+        >
+      </ion-menu-toggle>
+    }
+  }
+</ion-list>

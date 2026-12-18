@@ -1,0 +1,31 @@
+{
+  "title": "Visit",
+  "icon": "map-outline",
+  "description": "Read the room plan before you arrive.",
+  "image": "images/venue-plan.svg",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Plan your visit"
+    },
+    {
+      "type": "paragraph",
+      "text": "This illustrative plan connects three rooms in a straight line. Replace it with accurate information for your venue."
+    },
+    {
+      "type": "image",
+      "src": "images/venue-plan.svg",
+      "alt": "Three rooms labeled A, B and C are connected from left to right.",
+      "caption": "An original schematic plan for this fictional example."
+    },
+    {
+      "type": "paragraph",
+      "sentences": [
+        {
+          "text": "Room A is followed by room B, then room C."
+        }
+      ]
+    }
+  ]
+}

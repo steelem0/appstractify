@@ -1,0 +1,158 @@
+{
+  "title": {
+    "en": "Earth",
+    "fr": "Terre"
+  },
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "Earth, our shared home",
+        "fr": "La Terre, notre foyer commun"
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/earth.svg",
+      "alt": {
+        "en": "Schematic blue Earth with green land shapes and a pale atmosphere against a dark sky.",
+        "fr": "Schéma de la Terre bleue, avec des formes terrestres vertes et une atmosphère pâle sur un ciel sombre."
+      },
+      "caption": {
+        "en": "Original schematic illustration; shapes and colours are not a geographic map.",
+        "fr": "Illustration schématique originale ; les formes et les couleurs ne constituent pas une carte géographique."
+      }
+    },
+    {
+      "type": "paragraph",
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Earth has a natural satellite called the ",
+                "fr": "La Terre possède un satellite naturel appelé la "
+              }
+            },
+            {
+              "text": {
+                "en": "Moon",
+                "fr": "Lune"
+              },
+              "bold": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Liquid water",
+                "fr": "L’eau liquide"
+              },
+              "italic": true
+            },
+            {
+              "text": {
+                "en": " connects its oceans, clouds and living things.",
+                "fr": " relie ses océans, ses nuages et les êtres vivants."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": {
+        "en": "Look more closely",
+        "fr": "Regardez de plus près"
+      }
+    },
+    {
+      "type": "paragraph",
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Water is written H",
+                "fr": "L’eau s’écrit H"
+              }
+            },
+            {
+              "text": "2",
+              "subscript": true
+            },
+            {
+              "text": "O."
+            }
+          ]
+        },
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A square kilometre is written km",
+                "fr": "Un kilomètre carré s’écrit km"
+              }
+            },
+            {
+              "text": "2",
+              "superscript": true
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "paragraph",
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "A question to keep:",
+                "fr": "Une question à retenir :"
+              },
+              "underline": true
+            },
+            {
+              "text": {
+                "en": " how does water shape a world?",
+                "fr": " comment l’eau façonne-t-elle un monde ?"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "text": {
+        "en": "Compare Earth with Mars",
+        "fr": "Comparer la Terre et Mars"
+      },
+      "action": {
+        "type": "navigate",
+        "target": "/solar-system/mars"
+      },
+      "icon": "arrow-forward-outline",
+      "iconPosition": "end"
+    }
+  ],
+  "icon": "earth-outline",
+  "description": {
+    "en": "Discover our shared home, its water and its natural satellite.",
+    "fr": "Découvrez notre foyer commun, son eau et son satellite naturel."
+  },
+  "image": "images/earth.svg"
+}

@@ -1,0 +1,37 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "urn:appstractify:section",
+  "title": "Section definition",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "title": {
+      "$ref": "urn:appstractify:localization#/definitions/text"
+    },
+    "icon": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Optional Ionicons name. Missing or unrecognized names use a folder icon."
+    },
+    "components": {
+      "type": "array",
+      "items": {},
+      "description": "Ordered components, individually validated using the registry. Defaults to an empty array."
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+        "description": "A lowercase filename slug without extension or directory separators."
+      },
+      "description": "Ordered child section slugs resolved relative to the current section."
+    },
+    "description": {
+      "$ref": "urn:appstractify:localization#/definitions/text"
+    },
+    "image": {
+      "$ref": "urn:appstractify:localization#/definitions/asset"
+    }
+  }
+}

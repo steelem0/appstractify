@@ -1,0 +1,31 @@
+{
+  "title": "Garden room",
+  "icon": "leaf-outline",
+  "description": "Look closely at leaves and seeds.",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "The garden room"
+    },
+    {
+      "type": "card",
+      "title": "Notice a pattern",
+      "children": [
+        {
+          "type": "paragraph",
+          "text": "Compare the edges of two leaves. Describe what you notice."
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "text": "Return to the collection",
+      "action": {
+        "type": "navigate",
+        "target": "/collection"
+      },
+      "fill": "outline"
+    }
+  ]
+}

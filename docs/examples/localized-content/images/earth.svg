@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" fill="#0b2035"/>
+  <g fill="#eaf5ff"><circle cx="90" cy="90" r="3"/><circle cx="830" cy="110" r="2"/><circle cx="760" cy="420" r="3"/><circle cx="170" cy="400" r="2"/></g>
+  <circle cx="480" cy="270" r="193" fill="#8fd0e6"/>
+  <circle cx="480" cy="270" r="180" fill="#256ca4"/>
+  <clipPath id="planet"><circle cx="480" cy="270" r="180"/></clipPath>
+  <g clip-path="url(#planet)" fill="#62b899"><path d="M320 155 370 110 435 132 450 180 416 218 450 255 405 270 390 330 342 300 322 240Z"/><path d="M535 140 620 175 650 240 602 266 559 241 520 263 489 223Z"/><path d="m480 290 60-20 54 55-30 75-49 40-30-62Z"/></g>
+  <path d="M346 190Q480 120 610 195M333 340Q480 285 622 346" fill="none" stroke="#e7f4ff" stroke-width="14" opacity=".65"/>
+</svg>

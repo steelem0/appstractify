@@ -1,0 +1,135 @@
+{
+  "title": {
+    "en": "Home",
+    "fr": "Accueil"
+  },
+  "icon": "home-outline",
+  "description": {
+    "en": "Begin your visit.",
+    "fr": "Commencez votre visite."
+  },
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "Stories connect us",
+        "fr": "Les histoires nous relient"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Choose a room, look closely, and follow a question.",
+        "fr": "Choisissez une salle, observez et suivez une question."
+      }
+    },
+    {
+      "type": "section-menu",
+      "source": "root",
+      "layout": "cards"
+    },
+    {
+      "type": "container",
+      "ariaLabel": {
+        "en": "Plan your visit",
+        "fr": "Préparer votre visite"
+      },
+      "children": [
+        {
+          "type": "card",
+          "title": {
+            "en": "Before you arrive",
+            "fr": "Avant votre arrivée"
+          },
+          "children": [
+            {
+              "type": "heading",
+              "level": 2,
+              "text": {
+                "en": "Make a plan",
+                "fr": "Préparez votre parcours"
+              }
+            },
+            {
+              "type": "paragraph",
+              "sentences": [
+                {
+                  "text": {
+                    "en": "Every object has a story.",
+                    "fr": "Chaque objet a une histoire."
+                  }
+                },
+                {
+                  "fragments": [
+                    {
+                      "text": {
+                        "en": "Start with ",
+                        "fr": "Commencez par "
+                      }
+                    },
+                    {
+                      "text": {
+                        "en": "one question",
+                        "fr": "une question"
+                      },
+                      "bold": true
+                    },
+                    {
+                      "text": "."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "button",
+              "text": {
+                "en": "Plan your visit",
+                "fr": "Préparer votre visite"
+              },
+              "action": {
+                "type": "navigate",
+                "target": "/visit"
+              },
+              "icon": "arrow-forward-outline",
+              "iconPosition": "end",
+              "expand": "block"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "paragraph",
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Continue with the ",
+                "fr": "Poursuivez avec les "
+              }
+            },
+            {
+              "text": {
+                "en": "visitor resources",
+                "fr": "ressources pour les visiteurs"
+              },
+              "action": {
+                "type": "navigate",
+                "target": "/resources"
+              }
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

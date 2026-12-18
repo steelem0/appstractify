@@ -1,0 +1,18 @@
+{
+  "name": {
+    "en": "Explore the Universe",
+    "fr": "Explorer l’univers"
+  },
+  "version": "1.0.0",
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "defaultLanguage": "en",
+  "sections": [
+    "home",
+    "solar-system",
+    "resources",
+    "about"
+  ]
+}

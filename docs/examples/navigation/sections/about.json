@@ -1,0 +1,13 @@
+{
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "About this guide"
+    },
+    {
+      "type": "paragraph",
+      "text": "This example has one nested room and automatically generated navigation."
+    }
+  ]
+}

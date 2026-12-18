@@ -1,0 +1,32 @@
+{
+  "title": "Resources",
+  "icon": "book-outline",
+  "description": "Keep learning after your visit.",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Visitor resources"
+    },
+    {
+      "type": "paragraph",
+      "text": "The external link below is an example destination. Replace it with your own public resource."
+    },
+    {
+      "type": "link",
+      "text": "Open the example resource website",
+      "action": {
+        "type": "external",
+        "target": "https://example.org/"
+      }
+    },
+    {
+      "type": "link",
+      "text": "Read about this guide",
+      "action": {
+        "type": "navigate",
+        "target": "/about"
+      }
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Home",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Choose a place to begin"
+    },
+    {
+      "type": "section-menu",
+      "source": "root",
+      "layout": "cards"
+    },
+    {
+      "type": "button",
+      "text": "Visit the garden room",
+      "action": {
+        "type": "navigate",
+        "target": "/collection/garden"
+      }
+    },
+    {
+      "type": "link",
+      "text": "About this guide",
+      "action": {
+        "type": "navigate",
+        "target": "/about"
+      }
+    }
+  ]
+}

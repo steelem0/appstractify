@@ -1,0 +1,119 @@
+<a [attr.lang]="localization.uiLanguage('skip')" class="skip-link" href="#main-content" (click)="skip($event)">{{
+  localization.ui('skip')
+}}</a>
+<ion-split-pane contentId="app-main" when="lg" [disabled]="app.state() !== 'ready'">
+  <ion-menu
+    contentId="app-main"
+    menuId="section-navigation"
+    type="overlay"
+    [disabled]="app.state() !== 'ready'"
+    (ionWillOpen)="menuWillOpen()"
+    (ionDidClose)="menuDidClose()"
+    [attr.lang]="localization.uiLanguage('navigation')"
+    [attr.aria-label]="localization.ui('navigation')"
+  >
+    <ion-header class="ion-no-border">
+      <ion-toolbar class="menu-toolbar">
+        <div class="menu-brand">
+          @if (logo(); as logo) {
+            <img [src]="logo" alt="" (error)="logoFailed.set(true)" />
+          } @else {
+            <app-content-icon class="brand-icon" name="apps-outline" />
+          }
+          <p [appLocalizedLanguage]="app.config()?.name">
+            {{ app.config()?.name ?? 'Appstractify' | localize: localization.language() }}
+          </p>
+        </div>
+        <ion-buttons slot="end">
+          <ion-menu-toggle menu="section-navigation">
+            <ion-button
+              [attr.lang]="localization.uiLanguage('closeMenu')"
+              [attr.aria-label]="localization.ui('closeMenu')"
+              color="primary"
+              fill="clear"
+              ><app-content-icon name="close-outline"
+            /></ion-button>
+          </ion-menu-toggle>
+        </ion-buttons>
+      </ion-toolbar>
+    </ion-header>
+    <ion-content>
+      <div class="side-navigation">
+        <app-section-navigation [sections]="sections.tree()" />
+      </div>
+    </ion-content>
+  </ion-menu>
+  <div id="app-main" class="ion-page application-page">
+    <ion-header class="ion-no-border">
+      <ion-toolbar class="shell-toolbar">
+        <ion-buttons slot="start">
+          <ion-menu-toggle menu="section-navigation">
+            <ion-button
+              #menuTrigger
+              color="primary"
+              fill="clear"
+              [attr.lang]="localization.uiLanguage('openMenu')"
+              [attr.aria-label]="localization.ui('openMenu')"
+              [attr.aria-expanded]="menuOpen()"
+            >
+              <app-content-icon slot="icon-only" name="menu-outline" />
+            </ion-button>
+          </ion-menu-toggle>
+          @if (navigation.backTarget(); as target) {
+            <ion-button
+              color="primary"
+              fill="clear"
+              [attr.lang]="localization.uiLanguage('back')"
+              [attr.aria-label]="localization.ui('back')"
+              (click)="back(target)"
+            >
+              <app-content-icon slot="icon-only" name="chevron-back-outline" />
+            </ion-button>
+          }
+        </ion-buttons>
+        <ion-title [appLocalizedLanguage]="navigation.current()?.title ?? app.config()?.name">{{
+          navigation.current()?.title ?? app.config()?.name ?? 'Appstractify' | localize: localization.language()
+        }}</ion-title>
+        @if (app.state() === 'ready') {
+          <ion-buttons
+            slot="end"
+            class="language-switch"
+            role="group"
+            [attr.lang]="localization.uiLanguage('language')"
+            [attr.aria-label]="localization.ui('language')"
+          >
+            @for (language of localization.languages(); track language) {
+              <ion-button
+                [attr.lang]="language"
+                [attr.aria-label]="localization.languageName(language)"
+                [attr.aria-pressed]="localization.language() === language"
+                [fill]="localization.language() === language ? 'solid' : 'clear'"
+                color="primary"
+                (click)="localization.setLanguage(language)"
+                >{{ language.toUpperCase() }}</ion-button
+              >
+            }
+          </ion-buttons>
+        }
+      </ion-toolbar>
+    </ion-header>
+    <main id="main-content" class="shell-main" tabindex="-1">
+      @if (app.state() === 'ready') {
+        <ion-router-outlet (stackDidChange)="pageChanged()" />
+      } @else {
+        <ion-content
+          ><div class="section-body">
+            @if (app.state() === 'loading') {
+              <p role="status" [attr.lang]="localization.uiLanguage('loading')">{{ localization.ui('loading') }}</p>
+            } @else {
+              <h1 [attr.lang]="localization.uiLanguage('configurationError')">
+                {{ localization.ui('configurationError') }}
+              </h1>
+            }
+            <app-content-diagnostics /></div
+        ></ion-content>
+      }
+    </main>
+  </div>
+</ion-split-pane>
+<app-image-viewer />

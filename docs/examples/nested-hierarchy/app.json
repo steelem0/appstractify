@@ -1,0 +1,13 @@
+{
+  "name": "Nested reference guide",
+  "version": "1.0.0",
+  "languages": [
+    "en"
+  ],
+  "defaultLanguage": "en",
+  "sections": [
+    "home",
+    "collection",
+    "about"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "title": {
+    "en": "Resources",
+    "fr": "Ressources"
+  },
+  "icon": "book-outline",
+  "description": {
+    "en": "Keep learning after your visit.",
+    "fr": "Poursuivez vos découvertes après la visite."
+  },
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "Visitor resources",
+        "fr": "Ressources pour les visiteurs"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The external link below is an example destination. Replace it with your own public resource.",
+        "fr": "Le lien externe ci-dessous est un exemple. Remplacez-le par votre propre ressource publique."
+      }
+    },
+    {
+      "type": "link",
+      "text": {
+        "en": "Open the example resource website",
+        "fr": "Ouvrir le site de ressources de l’exemple"
+      },
+      "action": {
+        "type": "external",
+        "target": "https://example.org/"
+      }
+    },
+    {
+      "type": "link",
+      "text": {
+        "en": "Read about this guide",
+        "fr": "Lire la présentation de ce guide"
+      },
+      "action": {
+        "type": "navigate",
+        "target": "/about"
+      }
+    }
+  ]
+}

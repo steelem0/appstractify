@@ -1,0 +1,14 @@
+{
+  "title": "About",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "About"
+    },
+    {
+      "type": "paragraph",
+      "text": "An example of nested reference content."
+    }
+  ]
+}

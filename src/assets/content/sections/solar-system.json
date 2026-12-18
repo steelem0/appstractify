@@ -1,0 +1,67 @@
+{
+  "title": {
+    "en": "Solar System",
+    "fr": "Système solaire"
+  },
+  "icon": "planet-outline",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "Our Solar System",
+        "fr": "Notre Système solaire"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "The Sun holds a family of planets, moons and smaller objects in orbit. Earth and Mars offer two different places to begin comparing worlds.",
+        "fr": "Le Soleil retient en orbite une famille de planètes, de lunes et de petits objets. La Terre et Mars offrent deux points de départ pour comparer les mondes."
+      }
+    },
+    {
+      "type": "image",
+      "src": {
+        "en": "images/en/solar-system.svg",
+        "fr": "images/fr/solar-system.svg"
+      },
+      "fullSrc": {
+        "en": "images/solar-system-full-en.svg",
+        "fr": "images/solar-system-full-fr.svg"
+      },
+      "alt": {
+        "en": "The Sun followed by Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Sizes and distances are not to scale.",
+        "fr": "Le Soleil suivi de Mercure, Vénus, la Terre, Mars, Jupiter, Saturne, Uranus et Neptune. Tailles et distances non à l’échelle."
+      },
+      "caption": {
+        "en": "An original labeled diagram. Switch to French to see the translated labels.",
+        "fr": "Un diagramme original légendé. Passez à l’anglais pour voir les libellés traduits."
+      }
+    },
+    {
+      "type": "section-menu",
+      "source": "children",
+      "layout": "cards"
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Compare the surfaces, atmospheres and clues each world offers. Begin with the question that interests you.",
+        "fr": "Comparez les surfaces, les atmosphères et les indices offerts par chaque monde. Commencez par la question qui vous intéresse."
+      }
+    }
+  ],
+  "sections": [
+    "earth",
+    "mars"
+  ],
+  "description": {
+    "en": "Meet the planets and follow a path through our cosmic neighbourhood.",
+    "fr": "Découvrez les planètes et parcourez notre voisinage cosmique."
+  },
+  "image": {
+    "en": "images/en/solar-system.svg",
+    "fr": "images/fr/solar-system.svg"
+  }
+}

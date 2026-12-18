@@ -1,0 +1,110 @@
+{
+  "title": {
+    "en": "Resources",
+    "fr": "Ressources"
+  },
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "Keep exploring",
+        "fr": "Poursuivre l’exploration"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "These independent resources offer more ways to observe and learn. External links open in another browser tab.",
+        "fr": "Ces ressources indépendantes offrent d’autres façons d’observer et d’apprendre. Les liens externes s’ouvrent dans un autre onglet."
+      }
+    },
+    {
+      "type": "button",
+      "text": {
+        "en": "Visit the Government of Canada",
+        "fr": "Visiter le gouvernement du Canada"
+      },
+      "ariaLabel": {
+        "en": "Visit the Government of Canada website",
+        "fr": "Visiter le gouvernement du Canada sur son site Web"
+      },
+      "action": {
+        "type": "external",
+        "target": {
+          "en": "https://www.canada.ca/en.html",
+          "fr": "https://www.canada.ca/fr.html"
+        }
+      }
+    },
+    {
+      "type": "paragraph",
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "For public information, visit the ",
+                "fr": "Pour obtenir des renseignements publics, consultez le "
+              }
+            },
+            {
+              "text": {
+                "en": "Government of Canada website",
+                "fr": "site Web du gouvernement du Canada"
+              },
+              "action": {
+                "type": "external",
+                "target": {
+                  "en": "https://www.canada.ca/en.html",
+                  "fr": "https://www.canada.ca/fr.html"
+                }
+              }
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "link",
+      "text": {
+        "en": "NASA science",
+        "fr": "Sciences de la NASA"
+      },
+      "action": {
+        "type": "external",
+        "target": "https://science.nasa.gov/"
+      }
+    },
+    {
+      "type": "link",
+      "text": {
+        "en": "Canadian Space Agency",
+        "fr": "Agence spatiale canadienne"
+      },
+      "action": {
+        "type": "external",
+        "target": "https://www.asc-csa.gc.ca/"
+      }
+    },
+    {
+      "type": "link",
+      "text": {
+        "en": "Return to Earth",
+        "fr": "Retourner sur Terre"
+      },
+      "action": {
+        "type": "navigate",
+        "target": "/solar-system/earth"
+      }
+    }
+  ],
+  "icon": "library-outline",
+  "description": {
+    "en": "Continue your journey with trusted space and science resources.",
+    "fr": "Poursuivez votre parcours avec des ressources scientifiques et spatiales."
+  }
+}

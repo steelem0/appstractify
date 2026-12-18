@@ -1,0 +1,20 @@
+{
+  "title": "Collection",
+  "icon": "albums-outline",
+  "description": "Find a room and follow its stories.",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Explore the collection"
+    },
+    {
+      "type": "section-menu",
+      "source": "children",
+      "layout": "cards"
+    }
+  ],
+  "sections": [
+    "garden"
+  ]
+}

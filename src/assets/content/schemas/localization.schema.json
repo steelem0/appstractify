@@ -1,0 +1,89 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "urn:appstractify:localization",
+  "title": "Shared localized values",
+  "definitions": {
+    "language": {
+      "type": "string",
+      "pattern": "^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-(?:[A-Z]{2}|[0-9]{3}))?$"
+    },
+    "text": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1
+        },
+        {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "$ref": "#/definitions/language"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      ]
+    },
+    "textPart": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "$ref": "#/definitions/language"
+          },
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      ]
+    },
+    "asset": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^images/(?:[a-zA-Z0-9_-]+/)*[a-zA-Z0-9_-]+\\.(?:avif|gif|jpe?g|png|svg|webp)$",
+          "description": "Path relative to assets/content. Only local images are supported."
+        },
+        {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "$ref": "#/definitions/language"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^images/(?:[a-zA-Z0-9_-]+/)*[a-zA-Z0-9_-]+\\.(?:avif|gif|jpe?g|png|svg|webp)$",
+            "description": "Path relative to assets/content. Only local images are supported."
+          }
+        }
+      ]
+    },
+    "url": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "^https?://[^\\s]+$",
+          "format": "external-url"
+        },
+        {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "$ref": "#/definitions/language"
+          },
+          "additionalProperties": {
+            "type": "string",
+            "pattern": "^https?://[^\\s]+$",
+            "format": "external-url"
+          }
+        }
+      ]
+    }
+  }
+}

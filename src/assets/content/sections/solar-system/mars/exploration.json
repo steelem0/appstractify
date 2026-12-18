@@ -1,0 +1,69 @@
+{
+  "title": {
+    "en": "Exploration",
+    "fr": "Exploration"
+  },
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "Explore with questions",
+        "fr": "Explorer avec des questions"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Orbiters see broad patterns. Rovers study nearby rocks. Together, observations at different scales help researchers compare possible explanations.",
+        "fr": "Les orbiteurs observent de vastes structures. Les rovers étudient les roches voisines. Ensemble, ces observations à différentes échelles aident à comparer les explications possibles."
+      }
+    },
+    {
+      "type": "paragraph",
+      "sentences": [
+        {
+          "fragments": [
+            {
+              "text": {
+                "en": "Continue with ",
+                "fr": "Poursuivez avec "
+              }
+            },
+            {
+              "text": {
+                "en": "NASA’s Mars exploration resources",
+                "fr": "les ressources de la NASA sur Mars"
+              },
+              "action": {
+                "type": "external",
+                "target": "https://science.nasa.gov/mars/"
+              }
+            },
+            {
+              "text": "."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "text": {
+        "en": "Return to Mars",
+        "fr": "Retourner sur Mars"
+      },
+      "action": {
+        "type": "navigate",
+        "target": "/solar-system/mars"
+      },
+      "icon": "arrow-forward-outline",
+      "iconPosition": "end"
+    }
+  ],
+  "icon": "telescope-outline",
+  "description": {
+    "en": "How observations become questions we can test.",
+    "fr": "Comment les observations deviennent des questions vérifiables."
+  }
+}

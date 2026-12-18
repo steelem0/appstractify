@@ -1,0 +1,12 @@
+{
+  "name": "River Museum",
+  "version": "1.0.0",
+  "languages": [
+    "en"
+  ],
+  "defaultLanguage": "en",
+  "sections": [
+    "home",
+    "about"
+  ]
+}

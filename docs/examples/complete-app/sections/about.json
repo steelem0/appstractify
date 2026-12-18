@@ -1,0 +1,34 @@
+{
+  "title": {
+    "en": "About",
+    "fr": "À propos"
+  },
+  "icon": "information-circle-outline",
+  "description": {
+    "en": "Learn how to use this guide.",
+    "fr": "Découvrez comment utiliser ce guide."
+  },
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "About this guide",
+        "fr": "À propos de ce guide"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "This museum is fictional. The sample text and diagrams are teaching material, not operating information for a real venue.",
+        "fr": "Ce musée est fictif. Les textes et les schémas servent à l’apprentissage et ne décrivent pas un établissement réel."
+      }
+    },
+    {
+      "type": "image",
+      "src": "images/museum-mark.svg",
+      "decorative": true,
+      "alt": ""
+    }
+  ]
+}

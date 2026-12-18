@@ -1,0 +1,14 @@
+{
+  "title": "Garden",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Garden"
+    },
+    {
+      "type": "paragraph",
+      "text": "Observe the plants and their labels."
+    }
+  ]
+}

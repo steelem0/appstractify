@@ -1,0 +1,19 @@
+{
+  "name": {
+    "en": "River Museum",
+    "fr": "Musée de la rivière"
+  },
+  "version": "1.0.0",
+  "languages": [
+    "en",
+    "fr"
+  ],
+  "defaultLanguage": "en",
+  "sections": [
+    "home",
+    "collection",
+    "visit",
+    "resources",
+    "about"
+  ]
+}

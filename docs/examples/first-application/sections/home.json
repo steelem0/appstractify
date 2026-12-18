@@ -1,0 +1,14 @@
+{
+  "title": "Home",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Welcome to River Museum"
+    },
+    {
+      "type": "paragraph",
+      "text": "Explore stories, objects and places."
+    }
+  ]
+}
