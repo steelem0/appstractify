@@ -21,7 +21,7 @@ Open the application after saving/reloading content. Diagnostics identify severi
 
 ## Every language variant
 
-Shared schemas validate all text/path/URL entries, even inactive languages. Configuration-aware inspection reports unconfigured/missing languages and incomplete image bundles. Runtime initialization checks each unique local image using HEAD, reporting ASSET-001 for missing files or HTML rewrites and ASSET-CHECK when the request cannot verify a file. The docs command checks the same references on disk. Missing translations remain diagnostics even when fallback is usable.
+Shared schemas validate all text/path/URL entries, even inactive languages. Configuration-aware inspection reports unconfigured/missing languages and incomplete image bundles. Runtime initialization checks each unique local image using HEAD, reporting ASSET-001 for missing files or HTML rewrites and ASSET-CHECK when the request cannot verify a file. The docs command checks the same references on disk. Missing translations remain diagnostics even when fallback is usable. A component with invalid/unusable translation data renders the standard unavailable notice while valid siblings remain. Incomplete image bundles can still display a coherent fallback and retain their diagnostics.
 
 ## Editor validation
 

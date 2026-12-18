@@ -22,6 +22,8 @@ Current localized properties are scalar strings or maps of strings. A map contai
 
 The reusable schema lives in `src/assets/content/schemas/localization.schema.json`. It defines language tags, nonempty text, text parts, image assets and external URLs. Configuration-aware validation then checks configured keys, translation completeness, image pairing and every local asset's existence. See [syntax and fallback](../localization/localization-syntax.md).
 
+The existing accessible-name property is `ariaLabel`; `accessibilityLabel` is not an alias. Forms, table captions and media transcripts are future component contracts, not currently accepted fields.
+
 ## Framework control translations
 
 `app.json.ui` is an optional object with the keys below. Each value is LocalizedText. Omitted keys use the built-in English/French catalog. Other configured languages should supply their own translations; I18N-004 identifies gaps. A partial custom map follows the same selected/default/configured-order policy and emits missing-translation diagnostics.

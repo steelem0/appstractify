@@ -49,13 +49,21 @@ For a labeled diagram, supply the corresponding files and descriptions. This com
 
 `fullSrc` is optional and informative-image-only. Omit it to open the resolved `src`; provide it for a larger or more detailed viewer asset. SVG already scales without a larger bitmap. Both properties follow the same safe image-path restrictions. Decorative images cannot supply fullSrc or enable zoom.
 
+## Running example
+
+These actual production-browser screenshots use the same route and component hierarchy, before and after a language change:
+
+![English Solar System page with English labels in the diagram](../assets/localized-diagram-en.png)
+
+![French Solar System page with translated titles, diagram labels, alternative text and caption](../assets/localized-diagram-fr.png)
+
 ## Keep image variants coherent
 
 When either source is a language map, select a language in the shared fallback order for which every localized source and informative alt map has an entry. Resolve that variant's caption and ariaLabel only in the same language. Shared strings remain shared. If an optional localized description lacks that variant, omit it instead of taking an incompatible language. Validation reports the incomplete definition as I18N-003; provide matching keys rather than relying on omission.
 
 For example, a French thumbnail with no French fullSrc falls back to a complete English thumbnail/fullSrc/alt bundle when one exists. It never opens an English full image from a French thumbnail. No compatible bundle produces an unavailable image. Missing physical files produce ASSET-001; a later image-load failure produces IMAGE-LOAD. Missing files are errors to correct, not silently completed translations.
 
-The viewer receives already resolved asset/alt/language data. It closes gracefully when the selected language changes; reopening uses the new language and resets zoom. This remains the web dialog, with no native image-viewer implementation.
+The viewer receives already resolved asset/alt/language data. It closes gracefully when the selected language changes; reopening uses the new language and resets zoom. This remains the web dialog, with no native image-viewer implementation. If the viewer-trigger prefix has no translation matching the image description, its accessible name uses the description alone to avoid mixed-language naming; supply app.ui.viewImage for that language.
 
 ## Navigation images and branding
 
