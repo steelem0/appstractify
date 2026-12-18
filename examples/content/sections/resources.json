@@ -1,0 +1,28 @@
+{
+  "title": {
+    "en": "Resources",
+    "fr": "Ressources"
+  },
+  "description": {
+    "en": "Guides and ideas for your next step.",
+    "fr": "Des guides et des idées pour la suite."
+  },
+  "icon": "book-outline",
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "Resources",
+        "fr": "Ressources"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": {
+        "en": "Build on the basics and keep exploring.",
+        "fr": "Appuyez-vous sur les bases et poursuivez votre exploration."
+      }
+    }
+  ]
+}

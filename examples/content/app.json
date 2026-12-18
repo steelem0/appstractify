@@ -1,0 +1,10 @@
+{
+  "name": {
+    "en": "My first application",
+    "fr": "Ma première application"
+  },
+  "version": "1.0.0",
+  "languages": ["en", "fr"],
+  "defaultLanguage": "en",
+  "sections": ["home", "resources"]
+}

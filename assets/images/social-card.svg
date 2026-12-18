@@ -1,0 +1,78 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="1200"
+  height="630"
+  viewBox="0 0 1200 630"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Appstractify — Define. Compose. Deploy.</title>
+  <desc id="desc">
+    Build accessible, multilingual applications using structured JSON. An
+    independent open-source project by Marcy Steele.
+  </desc>
+  <rect width="1200" height="630" fill="#0d1017" />
+  <path
+    d="M0 120h1200M0 240h1200M0 360h1200M0 480h1200M120 0v630M240 0v630M360 0v630M480 0v630M600 0v630M720 0v630M840 0v630M960 0v630M1080 0v630"
+    stroke="#303747"
+    stroke-opacity=".4"
+  />
+  <rect x="64" y="64" width="64" height="64" rx="12" fill="#1d2330" />
+  <g stroke="#b39bfb" stroke-width="4" fill="none">
+    <path
+      d="M89 78h-5v12q0 6-6 6 6 0 6 6v12h5m14-36h5v12q0 6 6 6-6 0-6 6v12h-5"
+    />
+  </g>
+  <text
+    x="148"
+    y="109"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="36"
+    font-weight="bold"
+    fill="#f1f5f9"
+  >
+    Appstractify
+  </text>
+  <text
+    x="64"
+    y="263"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="78"
+    font-weight="bold"
+    fill="#f1f5f9"
+  >
+    Build applications.
+  </text>
+  <text
+    x="64"
+    y="355"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="78"
+    font-weight="bold"
+    fill="#b39bfb"
+  >
+    Not boilerplate.
+  </text>
+  <text
+    x="68"
+    y="435"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="27"
+    fill="#a8b2c3"
+  >
+    Accessible. Multilingual. Defined in JSON.
+  </text>
+  <text x="68" y="551" font-family="monospace" font-size="21" fill="#b39bfb">
+    DEFINE. COMPOSE. DEPLOY.
+  </text>
+  <text
+    x="1136"
+    y="551"
+    text-anchor="end"
+    font-family="Arial, Helvetica, sans-serif"
+    font-size="21"
+    fill="#a8b2c3"
+  >
+    An open-source project by Marcy Steele
+  </text>
+</svg>

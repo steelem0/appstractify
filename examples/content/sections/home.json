@@ -1,0 +1,111 @@
+{
+  "title": {
+    "en": "Welcome",
+    "fr": "Bienvenue"
+  },
+  "components": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": {
+        "en": "A place to begin",
+        "fr": "Un point de départ"
+      }
+    },
+    {
+      "type": "paragraph",
+      "text": "Welcome to Appstractify."
+    },
+    {
+      "type": "paragraph",
+      "sentences": [
+        {
+          "text": "Build something."
+        },
+        {
+          "text": "Make it yours.",
+          "bold": true
+        }
+      ]
+    },
+    {
+      "type": "card",
+      "title": {
+        "en": "Hello, world.",
+        "fr": "Bonjour, le monde."
+      },
+      "children": [
+        {
+          "type": "paragraph",
+          "text": {
+            "en": "Your first application.",
+            "fr": "Votre première application."
+          }
+        }
+      ]
+    },
+    {
+      "type": "container",
+      "ariaLabel": {
+        "en": "A little inspiration",
+        "fr": "Un peu d’inspiration"
+      },
+      "children": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Think in objects."
+        },
+        {
+          "type": "paragraph",
+          "text": "Compose a complete experience."
+        }
+      ]
+    },
+    {
+      "type": "button",
+      "text": {
+        "en": "Explore",
+        "fr": "Explorer"
+      },
+      "action": {
+        "type": "navigate",
+        "target": "/resources"
+      }
+    },
+    {
+      "type": "link",
+      "text": {
+        "en": "Explore the source on GitHub",
+        "fr": "Explorer le code sur GitHub"
+      },
+      "action": {
+        "type": "external",
+        "target": "https://github.com/steelem0/appstractify"
+      }
+    },
+    {
+      "type": "image",
+      "src": {
+        "en": "images/diagram-en.svg",
+        "fr": "images/diagram-fr.svg"
+      },
+      "alt": {
+        "en": "Three connected steps: Define, Compose, Deploy.",
+        "fr": "Trois étapes reliées : définir, composer, déployer."
+      },
+      "caption": {
+        "en": "One structure. A language for every reader.",
+        "fr": "Une structure. Une langue pour chaque lecteur."
+      }
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "section-menu",
+      "source": "root",
+      "layout": "cards"
+    }
+  ]
+}

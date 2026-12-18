@@ -1,0 +1,2556 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Build accessible, multilingual, cross-platform applications using structured JSON with Appstractify, an open-source framework by Marcy Steele."
+    />
+    <meta name="author" content="Marcy Steele" />
+    <meta name="theme-color" content="#0d1017" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Appstractify" />
+    <meta
+      property="og:title"
+      content="Appstractify — JSON-Driven Application Development"
+    />
+    <meta
+      property="og:description"
+      content="Define. Compose. Deploy. Build accessible, multilingual applications using structured JSON. An independent open-source project by Marcy Steele."
+    />
+    <meta property="og:image" content="./assets/images/social-card.png" />
+    <meta
+      property="og:image:alt"
+      content="Appstractify — Build applications. Not boilerplate. An open-source project by Marcy Steele."
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Appstractify — Define. Compose. Deploy."
+    />
+    <meta
+      name="twitter:description"
+      content="Accessible, multilingual applications. Defined in JSON. Created by Marcy Steele."
+    />
+    <meta name="twitter:image" content="./assets/images/social-card.png" />
+    <title>Appstractify — JSON-Driven Application Development</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script src="./js/theme.js"></script>
+    <link rel="stylesheet" href="./css/tokens.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+    <script src="./js/main.js" defer></script>
+    <script src="./js/component-preview.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="wordmark" href="#overview" aria-label="Appstractify home"
+          ><svg
+            class="brand-symbol"
+            viewBox="0 0 40 40"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <g
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M14 5h-4v9c0 4-2 6-5 6 3 0 5 2 5 6v9h4M26 5h4v9c0 4 2 6 5 6-3 0-5 2-5 6v9h-4"
+              />
+            </g>
+            <path fill="currentColor" d="M17 13h6v5h-6zm0 9h6v5h-6z" /></svg
+          ><span>Appstractify</span></a
+        >
+        <div class="header-controls">
+          <button
+            class="icon-button"
+            id="appearance-toggle"
+            type="button"
+            aria-label="Switch to light appearance"
+            hidden
+          >
+            <span data-sun
+              ><svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <circle cx="12" cy="12" r="4" />
+                <path
+                  d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19M5 19l1.4-1.4M17.6 6.4 19 5"
+                /></svg></span
+            ><span data-moon hidden
+              ><svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M20 14.5A9 9 0 0 1 9.5 4a9 9 0 1 0 10.5 10.5Z" /></svg
+            ></span>
+          </button>
+          <button
+            class="icon-button"
+            id="navigation-toggle"
+            type="button"
+            aria-label="Open navigation"
+            aria-controls="primary-navigation"
+            aria-expanded="false"
+            hidden
+          >
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+          </button>
+        </div>
+        <nav
+          class="site-nav"
+          id="primary-navigation"
+          aria-label="Primary navigation"
+        >
+          <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#how-it-works">How it works</a></li>
+            <li><a href="#documentation">Documentation</a></li>
+            <li><a href="#getting-started">Getting started</a></li>
+            <li><a href="#roadmap">Roadmap</a></li>
+            <li>
+              <a
+                class="nav-github"
+                href="https://github.com/steelem0/appstractify"
+                >GitHub
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M14 4h6v6m0-6L10 14M9 4H4v16h16v-5" /></svg
+              ></a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content" tabindex="-1">
+      <section
+        class="hero"
+        id="overview"
+        aria-labelledby="hero-title"
+        tabindex="-1"
+      >
+        <div class="container">
+          <div class="hero-eyebrow">
+            <p class="eyebrow">
+              OPEN SOURCE · JSON-DRIVEN · ACCESSIBILITY-FIRST
+            </p>
+            <a
+              class="release-link"
+              href="https://github.com/steelem0/appstractify/releases/tag/v0.1.0"
+              >v0.1.0 · Initial public release
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M14 4h6v6m0-6L10 14M9 4H4v16h16v-5" /></svg
+            ></a>
+          </div>
+          <div class="hero-top">
+            <h1 id="hero-title">
+              Build applications.<br /><span>Not boilerplate.</span>
+            </h1>
+            <div class="hero-copy">
+              <p>
+                Appstractify transforms structured JSON into accessible,
+                multilingual, cross-platform applications.
+              </p>
+              <p>
+                Define your content, compose your components and let the
+                framework handle the implementation.
+              </p>
+              <div class="actions">
+                <a class="button button-primary" href="#getting-started"
+                  >Get started
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M4 12h15m-6-6 6 6-6 6" /></svg></a
+                ><a
+                  class="button"
+                  href="https://github.com/steelem0/appstractify"
+                  >View on GitHub
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                    focusable="false"
+                  >
+                    <path d="M14 4h6v6m0-6L10 14M9 4H4v16h16v-5" /></svg
+                ></a>
+              </div>
+              <p class="fine-print">
+                Independent. Open source. Created by Marcy Steele.
+              </p>
+            </div>
+          </div>
+          <div
+            class="hero-demo"
+            id="hero-demonstration"
+            data-localized-preview
+            data-definition="hero-json"
+          >
+            <div>
+              <div class="editor">
+                <div class="editor-bar">
+                  <span class="editor-filename"
+                    ><span class="file-dot" aria-hidden="true"></span>Card ·
+                    component definition</span
+                  ><button
+                    class="copy-button"
+                    type="button"
+                    data-copy-target="hero-json"
+                    data-copy-name="hero card JSON"
+                    aria-label="Copy hero card JSON"
+                    hidden
+                  >
+                    Copy
+                  </button>
+                </div>
+                <pre
+                  tabindex="0"
+                  role="region"
+                  aria-label="hero card JSON"
+                ><code id="hero-json" data-json data-schema="component">{
+  &quot;type&quot;: &quot;card&quot;,
+  &quot;title&quot;: {
+    &quot;en&quot;: &quot;Hello, world.&quot;,
+    &quot;fr&quot;: &quot;Bonjour, le monde.&quot;
+  },
+  &quot;children&quot;: [
+    {
+      &quot;type&quot;: &quot;paragraph&quot;,
+      &quot;text&quot;: {
+        &quot;en&quot;: &quot;Your first application.&quot;,
+        &quot;fr&quot;: &quot;Votre première application.&quot;
+      }
+    }
+  ]
+}</code></pre>
+              </div>
+              <p class="demo-caption">
+                Your content. Your structure. One JSON definition.
+              </p>
+            </div>
+            <div class="demo-connector" aria-hidden="true">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg
+              ><span>compose</span>
+            </div>
+            <div class="phone-wrap">
+              <div
+                class="phone"
+                role="group"
+                aria-label="Illustrative application preview"
+              >
+                <div class="phone-screen">
+                  <div class="phone-status" aria-hidden="true">
+                    <span>9:41</span><span>▰ ▰ ▰</span>
+                  </div>
+                  <div class="phone-toolbar" lang="en">
+                    <button
+                      class="phone-menu-button"
+                      type="button"
+                      data-app-menu-toggle
+                      aria-label="Open illustrative app menu"
+                      aria-controls="illustrative-app-menu"
+                      aria-expanded="false"
+                      disabled
+                    >
+                      <svg
+                        class="icon"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="M4 6h16M4 12h16M4 18h16" />
+                      </svg></button
+                    ><span class="phone-toolbar-title" data-app-name
+                      >My first application</span
+                    >
+                    <div
+                      class="language-controls"
+                      role="group"
+                      aria-label="Illustrative preview language"
+                      data-preview-language-controls
+                      hidden
+                    >
+                      <button
+                        type="button"
+                        lang="en"
+                        aria-label="English preview"
+                        aria-pressed="true"
+                        data-preview-language="en"
+                      >
+                        EN</button
+                      ><button
+                        type="button"
+                        lang="fr"
+                        aria-label="Aperçu en français"
+                        aria-pressed="false"
+                        data-preview-language="fr"
+                      >
+                        FR
+                      </button>
+                    </div>
+                  </div>
+                  <nav
+                    class="phone-drawer"
+                    id="illustrative-app-menu"
+                    aria-label="Illustrative app navigation"
+                    lang="en"
+                    hidden
+                  >
+                    <a href="#overview">Welcome</a
+                    ><a href="#component-showcase">Components</a
+                    ><a href="#documentation">Documentation</a>
+                  </nav>
+                  <div class="phone-body" data-preview-content lang="en">
+                    <p class="phone-overline" lang="en">
+                      A small idea, brought to life.
+                    </p>
+                    <div class="preview-card">
+                      <p class="preview-card-title" data-preview-field="title">
+                        Hello, world.
+                      </p>
+                      <p data-preview-field="children.0.text">
+                        Your first application.
+                      </p>
+                    </div>
+                    <p class="preview-context" lang="en">
+                      <svg
+                        class="icon"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="m5 12 4 4L19 6" />
+                      </svg>
+                      One structure. Two languages.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <p class="demo-caption">
+                Interactive illustration · not a running framework instance
+              </p>
+            </div>
+          </div>
+          <div class="hero-bottom">
+            <p><span>Define. Compose. Deploy.</span></p>
+            <p>Angular / Ionic / Capacitor / TypeScript</p>
+            <p>MIT licensed · Early-stage framework</p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section"
+        id="features"
+        aria-labelledby="features-title"
+        tabindex="-1"
+      >
+        <div class="container">
+          <div class="section-intro">
+            <div>
+              <p class="kicker">01 / A thoughtful foundation</p>
+              <h2 id="features-title">
+                More intention.<br /><span class="accent"
+                  >Less repetition.</span
+                >
+              </h2>
+            </div>
+            <p>
+              Focus on what your application says and how its parts fit
+              together. Appstractify takes care of the recurring work of
+              rendering, navigation and language selection.
+            </p>
+          </div>
+          <div class="feature-grid">
+            <article class="feature">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16" />
+              </svg>
+              <h3>JSON-driven development</h3>
+              <p>
+                Describe content, structure and navigation. Keep
+                application-specific UI code out of the authoring workflow.
+              </p>
+            </article>
+            <article class="feature">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path
+                  d="m12 2 10 6-10 6L2 8l10-6ZM2 12l10 6 10-6M2 16l10 6 10-6"
+                />
+              </svg>
+              <h3>Composable architecture</h3>
+              <p>
+                Combine small, reusable objects. Nest cards and containers to
+                build richer reading experiences.
+              </p>
+            </article>
+            <article class="feature">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <ellipse cx="12" cy="12" rx="4" ry="10" />
+                <path d="M2 12h20M4 6h16M4 18h16" />
+              </svg>
+              <h3>Multilingual by design</h3>
+              <p>
+                Keep text, image variants and destinations beside their
+                translations, within one application structure.
+              </p>
+            </article>
+            <article class="feature">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <circle cx="12" cy="4" r="2" />
+                <path d="M3 8h18m-9 0v6m0 0-5 8m5-8 5 8M7 8l1 6m9-6-1 6" />
+              </svg>
+              <h3>Accessibility-first</h3>
+              <p>
+                Semantic content, keyboard interactions and localized names,
+                with clear responsibilities for authors.
+              </p>
+            </article>
+            <article class="feature">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <rect x="2" y="3" width="14" height="12" rx="1" />
+                <path d="M4 20h8m-4-5v5" />
+                <rect x="16" y="9" width="6" height="12" rx="1" />
+              </svg>
+              <h3>A cross-platform foundation</h3>
+              <p>
+                Run on the web. Follow the Capacitor preparation guides to
+                package for Android and iOS.
+              </p>
+            </article>
+            <article class="feature">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M3 3h6V1h5v2h7v6h2v5h-2v7h-7v-2H9v2H3v-7h2V9H3V3Z" />
+              </svg>
+              <h3>An extensible framework</h3>
+              <p>
+                Add rendering components through typed contracts, schemas and
+                the dynamic component registry.
+              </p>
+            </article>
+            <article class="feature">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="m16 8-2 6-6 2 2-6 6-2Z" />
+              </svg>
+              <h3>Intelligent defaults</h3>
+              <p>
+                Let ordered sections generate routes, navigation menus and
+                responsive destination cards.
+              </p>
+            </article>
+            <article class="feature">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 20h16M6 16v-4m6 4V8m6 8V4M4 8l5-5 4 2 6-4" />
+              </svg>
+              <h3>Progressive complexity</h3>
+              <p>
+                Start with a paragraph. Introduce sentences, formatting, actions
+                and nested structures as you need them.
+              </p>
+            </article>
+          </div>
+          <p class="fine-print">
+            The browser runtime is available. Android and iOS packaging require
+            the documented native tools, project setup and signing; native
+            device behavior needs separate verification.
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="section"
+        id="how-it-works"
+        aria-labelledby="how-title"
+        tabindex="-1"
+      >
+        <div class="container">
+          <div class="section-intro">
+            <div>
+              <p class="kicker">02 / From definition to experience</p>
+              <h2 id="how-title">
+                Content in JSON.<br /><span class="accent"
+                  >An application around it.</span
+                >
+              </h2>
+            </div>
+            <p>
+              Authors work primarily in content files. The Angular framework
+              validates their structure, resolves language and navigation, and
+              selects the right Ionic components.
+            </p>
+          </div>
+          <ol class="steps">
+            <li>
+              <span class="step-number">01 — DEFINE</span>
+              <h3>Describe your application.</h3>
+              <p>
+                Give it a name, choose its languages and arrange sections. Add
+                text and local assets in plain, structured JSON.
+              </p>
+            </li>
+            <li>
+              <span class="step-number">02 — COMPOSE</span>
+              <h3>Build from small pieces.</h3>
+              <p>
+                Combine headings, paragraphs, cards, images and actions. Nest
+                components and sections where the content calls for it.
+              </p>
+            </li>
+            <li>
+              <span class="step-number">03 — DEPLOY</span>
+              <h3>Bring the content to life.</h3>
+              <p>
+                Preview it in the browser and create a production web build. Use
+                Capacitor’s separate setup to prepare native packages.
+              </p>
+            </li>
+          </ol>
+          <figure>
+            <div class="architecture">
+              <ol aria-label="Appstractify rendering workflow">
+                <li>JSON<br />content</li>
+                <li>Schema<br />validation</li>
+                <li>Localization<br />&amp; navigation</li>
+                <li>Appstractify<br />engine</li>
+                <li>Ionic Angular<br />components</li>
+                <li>Web<br />Android · iOS</li>
+              </ol>
+            </div>
+            <figcaption class="architecture-caption">
+              Content stays separate from implementation. Native distribution
+              adds its own tools and verification steps.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section
+        class="section"
+        id="component-showcase"
+        aria-labelledby="components-title"
+        tabindex="-1"
+      >
+        <div class="container">
+          <div class="section-intro">
+            <div>
+              <p class="kicker">03 / Small pieces, real possibilities</p>
+              <h2 id="components-title">
+                A vocabulary for<br /><span class="accent"
+                  >your application.</span
+                >
+              </h2>
+            </div>
+            <p>
+              Nine registered components, composed in your own way. Explore an
+              example, see an illustrative result and copy its JSON into an
+              application. Rich text is a paragraph variant.
+            </p>
+          </div>
+          <div class="showcase">
+            <div
+              class="showcase-tabs"
+              role="tablist"
+              aria-label="Component examples"
+              data-component-tabs
+              hidden
+            >
+              <button
+                type="button"
+                role="tab"
+                id="tab-heading"
+                aria-controls="component-heading"
+                aria-selected="true"
+                data-component-tab
+              >
+                Heading</button
+              ><button
+                type="button"
+                role="tab"
+                id="tab-paragraph"
+                aria-controls="component-paragraph"
+                aria-selected="false"
+                data-component-tab
+              >
+                Paragraph</button
+              ><button
+                type="button"
+                role="tab"
+                id="tab-formatted"
+                aria-controls="component-formatted"
+                aria-selected="false"
+                data-component-tab
+              >
+                Formatted text</button
+              ><button
+                type="button"
+                role="tab"
+                id="tab-card"
+                aria-controls="component-card"
+                aria-selected="false"
+                data-component-tab
+              >
+                Card</button
+              ><button
+                type="button"
+                role="tab"
+                id="tab-container"
+                aria-controls="component-container"
+                aria-selected="false"
+                data-component-tab
+              >
+                Container</button
+              ><button
+                type="button"
+                role="tab"
+                id="tab-button"
+                aria-controls="component-button"
+                aria-selected="false"
+                data-component-tab
+              >
+                Button</button
+              ><button
+                type="button"
+                role="tab"
+                id="tab-link"
+                aria-controls="component-link"
+                aria-selected="false"
+                data-component-tab
+              >
+                Hyperlink</button
+              ><button
+                type="button"
+                role="tab"
+                id="tab-image"
+                aria-controls="component-image"
+                aria-selected="false"
+                data-component-tab
+              >
+                Image</button
+              ><button
+                type="button"
+                role="tab"
+                id="tab-divider"
+                aria-controls="component-divider"
+                aria-selected="false"
+                data-component-tab
+              >
+                Divider</button
+              ><button
+                type="button"
+                role="tab"
+                id="tab-section-menu"
+                aria-controls="component-section-menu"
+                aria-selected="false"
+                data-component-tab
+              >
+                Section menu
+              </button>
+            </div>
+            <section
+              class="showcase-panel"
+              id="component-heading"
+              aria-labelledby="heading-heading"
+              data-component-panel
+            >
+              <h3 id="heading-heading">Heading</h3>
+              <p>
+                A clear starting point. Heading levels describe the
+                application’s reading structure.
+              </p>
+              <div class="showcase-layout">
+                <div class="editor">
+                  <div class="editor-bar">
+                    <span class="editor-filename"
+                      ><span class="file-dot" aria-hidden="true"></span
+                      >Component definition</span
+                    ><button
+                      class="copy-button"
+                      type="button"
+                      data-copy-target="json-heading"
+                      data-copy-name="Heading JSON"
+                      aria-label="Copy Heading JSON"
+                      hidden
+                    >
+                      Copy
+                    </button>
+                  </div>
+                  <pre
+                    tabindex="0"
+                    role="region"
+                    aria-label="Heading JSON"
+                  ><code id="json-heading" data-json data-schema="component">{
+  &quot;type&quot;: &quot;heading&quot;,
+  &quot;level&quot;: 1,
+  &quot;text&quot;: {
+    &quot;en&quot;: &quot;A place to begin&quot;,
+    &quot;fr&quot;: &quot;Un point de départ&quot;
+  }
+}</code></pre>
+                </div>
+                <div class="sample">
+                  <p class="sample-label">Illustrative result · English</p>
+                  <div class="sample-content">
+                    <p class="sample-heading">A place to begin</p>
+                    <p class="fine-print" style="color: #596274">
+                      A level-one heading in the authored application.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="showcase-panel"
+              id="component-paragraph"
+              aria-labelledby="heading-paragraph"
+              data-component-panel
+            >
+              <h3 id="heading-paragraph">Paragraph</h3>
+              <p>
+                Start with ordinary text. Add another component for a new
+                paragraph.
+              </p>
+              <div class="showcase-layout">
+                <div class="editor">
+                  <div class="editor-bar">
+                    <span class="editor-filename"
+                      ><span class="file-dot" aria-hidden="true"></span
+                      >Component definition</span
+                    ><button
+                      class="copy-button"
+                      type="button"
+                      data-copy-target="json-paragraph"
+                      data-copy-name="Paragraph JSON"
+                      aria-label="Copy Paragraph JSON"
+                      hidden
+                    >
+                      Copy
+                    </button>
+                  </div>
+                  <pre
+                    tabindex="0"
+                    role="region"
+                    aria-label="Paragraph JSON"
+                  ><code id="json-paragraph" data-json data-schema="component">{
+  &quot;type&quot;: &quot;paragraph&quot;,
+  &quot;text&quot;: &quot;Welcome to Appstractify.&quot;
+}</code></pre>
+                </div>
+                <div class="sample">
+                  <p class="sample-label">Illustrative result · English</p>
+                  <div class="sample-content">
+                    <p>Welcome to Appstractify.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="showcase-panel"
+              id="component-formatted"
+              aria-labelledby="heading-formatted"
+              data-component-panel
+            >
+              <h3 id="heading-formatted">Formatted text</h3>
+              <p>
+                Compose sentences and fragments. This is a paragraph variant,
+                not an additional component type.
+              </p>
+              <div class="showcase-layout">
+                <div class="editor">
+                  <div class="editor-bar">
+                    <span class="editor-filename"
+                      ><span class="file-dot" aria-hidden="true"></span
+                      >Component definition</span
+                    ><button
+                      class="copy-button"
+                      type="button"
+                      data-copy-target="json-formatted"
+                      data-copy-name="Formatted text JSON"
+                      aria-label="Copy Formatted text JSON"
+                      hidden
+                    >
+                      Copy
+                    </button>
+                  </div>
+                  <pre
+                    tabindex="0"
+                    role="region"
+                    aria-label="Formatted text JSON"
+                  ><code id="json-formatted" data-json data-schema="component">{
+  &quot;type&quot;: &quot;paragraph&quot;,
+  &quot;sentences&quot;: [
+    {
+      &quot;text&quot;: &quot;Build something.&quot;
+    },
+    {
+      &quot;text&quot;: &quot;Make it yours.&quot;,
+      &quot;bold&quot;: true
+    }
+  ]
+}</code></pre>
+                </div>
+                <div class="sample">
+                  <p class="sample-label">Illustrative result · English</p>
+                  <div class="sample-content">
+                    <p>Build something. <strong>Make it yours.</strong></p>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="showcase-panel"
+              id="component-card"
+              aria-labelledby="heading-card"
+              data-component-panel
+            >
+              <h3 id="heading-card">Card</h3>
+              <p>Group a title and nested content in one reusable object.</p>
+              <div class="showcase-layout">
+                <div class="editor">
+                  <div class="editor-bar">
+                    <span class="editor-filename"
+                      ><span class="file-dot" aria-hidden="true"></span
+                      >Component definition</span
+                    ><button
+                      class="copy-button"
+                      type="button"
+                      data-copy-target="json-card"
+                      data-copy-name="Card JSON"
+                      aria-label="Copy Card JSON"
+                      hidden
+                    >
+                      Copy
+                    </button>
+                  </div>
+                  <pre
+                    tabindex="0"
+                    role="region"
+                    aria-label="Card JSON"
+                  ><code id="json-card" data-json data-schema="component">{
+  &quot;type&quot;: &quot;card&quot;,
+  &quot;title&quot;: {
+    &quot;en&quot;: &quot;Hello, world.&quot;,
+    &quot;fr&quot;: &quot;Bonjour, le monde.&quot;
+  },
+  &quot;children&quot;: [
+    {
+      &quot;type&quot;: &quot;paragraph&quot;,
+      &quot;text&quot;: {
+        &quot;en&quot;: &quot;Your first application.&quot;,
+        &quot;fr&quot;: &quot;Votre première application.&quot;
+      }
+    }
+  ]
+}</code></pre>
+                </div>
+                <div class="sample">
+                  <p class="sample-label">Illustrative result · English</p>
+                  <div class="sample-content">
+                    <div class="preview-card">
+                      <p class="preview-card-title">Hello, world.</p>
+                      <p>Your first application.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="showcase-panel"
+              id="component-container"
+              aria-labelledby="heading-container"
+              data-component-panel
+            >
+              <h3 id="heading-container">Container</h3>
+              <p>Compose child components without adding a visual card.</p>
+              <div class="showcase-layout">
+                <div class="editor">
+                  <div class="editor-bar">
+                    <span class="editor-filename"
+                      ><span class="file-dot" aria-hidden="true"></span
+                      >Component definition</span
+                    ><button
+                      class="copy-button"
+                      type="button"
+                      data-copy-target="json-container"
+                      data-copy-name="Container JSON"
+                      aria-label="Copy Container JSON"
+                      hidden
+                    >
+                      Copy
+                    </button>
+                  </div>
+                  <pre
+                    tabindex="0"
+                    role="region"
+                    aria-label="Container JSON"
+                  ><code id="json-container" data-json data-schema="component">{
+  &quot;type&quot;: &quot;container&quot;,
+  &quot;ariaLabel&quot;: {
+    &quot;en&quot;: &quot;A little inspiration&quot;,
+    &quot;fr&quot;: &quot;Un peu d’inspiration&quot;
+  },
+  &quot;children&quot;: [
+    {
+      &quot;type&quot;: &quot;heading&quot;,
+      &quot;level&quot;: 2,
+      &quot;text&quot;: &quot;Think in objects.&quot;
+    },
+    {
+      &quot;type&quot;: &quot;paragraph&quot;,
+      &quot;text&quot;: &quot;Compose a complete experience.&quot;
+    }
+  ]
+}</code></pre>
+                </div>
+                <div class="sample">
+                  <p class="sample-label">Illustrative result · English</p>
+                  <div class="sample-content">
+                    <div
+                      class="sample-group"
+                      role="group"
+                      aria-label="A little inspiration"
+                    >
+                      <p class="sample-heading">Think in objects.</p>
+                      <p>Compose a complete experience.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="showcase-panel"
+              id="component-button"
+              aria-labelledby="heading-button"
+              data-component-panel
+            >
+              <h3 id="heading-button">Button</h3>
+              <p>
+                Keep appearance and behavior separate. Internal destinations
+                stay the same in every language.
+              </p>
+              <div class="showcase-layout">
+                <div class="editor">
+                  <div class="editor-bar">
+                    <span class="editor-filename"
+                      ><span class="file-dot" aria-hidden="true"></span
+                      >Component definition</span
+                    ><button
+                      class="copy-button"
+                      type="button"
+                      data-copy-target="json-button"
+                      data-copy-name="Button JSON"
+                      aria-label="Copy Button JSON"
+                      hidden
+                    >
+                      Copy
+                    </button>
+                  </div>
+                  <pre
+                    tabindex="0"
+                    role="region"
+                    aria-label="Button JSON"
+                  ><code id="json-button" data-json data-schema="component">{
+  &quot;type&quot;: &quot;button&quot;,
+  &quot;text&quot;: {
+    &quot;en&quot;: &quot;Explore&quot;,
+    &quot;fr&quot;: &quot;Explorer&quot;
+  },
+  &quot;action&quot;: {
+    &quot;type&quot;: &quot;navigate&quot;,
+    &quot;target&quot;: &quot;/resources&quot;
+  }
+}</code></pre>
+                </div>
+                <div class="sample">
+                  <p class="sample-label">Illustrative result · English</p>
+                  <div class="sample-content">
+                    <button
+                      type="button"
+                      class="sample-button"
+                      data-illustrative-action
+                      disabled
+                    >
+                      Explore
+                      <svg
+                        class="icon"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="M4 12h15m-6-6 6 6-6 6" />
+                      </svg>
+                    </button>
+                    <p class="sample-feedback" data-preview-feedback>
+                      In your application, this opens <code>/resources</code>.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="showcase-panel"
+              id="component-link"
+              aria-labelledby="heading-link"
+              data-component-panel
+            >
+              <h3 id="heading-link">Hyperlink</h3>
+              <p>
+                Use native link semantics for a destination, with safe external
+                URL handling.
+              </p>
+              <div class="showcase-layout">
+                <div class="editor">
+                  <div class="editor-bar">
+                    <span class="editor-filename"
+                      ><span class="file-dot" aria-hidden="true"></span
+                      >Component definition</span
+                    ><button
+                      class="copy-button"
+                      type="button"
+                      data-copy-target="json-link"
+                      data-copy-name="Hyperlink JSON"
+                      aria-label="Copy Hyperlink JSON"
+                      hidden
+                    >
+                      Copy
+                    </button>
+                  </div>
+                  <pre
+                    tabindex="0"
+                    role="region"
+                    aria-label="Hyperlink JSON"
+                  ><code id="json-link" data-json data-schema="component">{
+  &quot;type&quot;: &quot;link&quot;,
+  &quot;text&quot;: {
+    &quot;en&quot;: &quot;Explore the source on GitHub&quot;,
+    &quot;fr&quot;: &quot;Explorer le code sur GitHub&quot;
+  },
+  &quot;action&quot;: {
+    &quot;type&quot;: &quot;external&quot;,
+    &quot;target&quot;: &quot;https://github.com/steelem0/appstractify&quot;
+  }
+}</code></pre>
+                </div>
+                <div class="sample">
+                  <p class="sample-label">Illustrative result · English</p>
+                  <div class="sample-content">
+                    <a href="https://github.com/steelem0/appstractify"
+                      >Explore the source on GitHub
+                      <svg
+                        class="icon"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="M14 4h6v6m0-6L10 14M9 4H4v16h16v-5" /></svg
+                    ></a>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="showcase-panel"
+              id="component-image"
+              aria-labelledby="heading-image"
+              data-component-panel
+            >
+              <h3 id="heading-image">Image</h3>
+              <p>
+                Pair a local image with meaningful alternative text, and supply
+                translated assets when needed.
+              </p>
+              <div class="showcase-layout">
+                <div class="editor">
+                  <div class="editor-bar">
+                    <span class="editor-filename"
+                      ><span class="file-dot" aria-hidden="true"></span
+                      >Component definition</span
+                    ><button
+                      class="copy-button"
+                      type="button"
+                      data-copy-target="json-image"
+                      data-copy-name="Image JSON"
+                      aria-label="Copy Image JSON"
+                      hidden
+                    >
+                      Copy
+                    </button>
+                  </div>
+                  <pre
+                    tabindex="0"
+                    role="region"
+                    aria-label="Image JSON"
+                  ><code id="json-image" data-json data-schema="component">{
+  &quot;type&quot;: &quot;image&quot;,
+  &quot;src&quot;: {
+    &quot;en&quot;: &quot;images/diagram-en.svg&quot;,
+    &quot;fr&quot;: &quot;images/diagram-fr.svg&quot;
+  },
+  &quot;alt&quot;: {
+    &quot;en&quot;: &quot;Three connected steps: Define, Compose, Deploy.&quot;,
+    &quot;fr&quot;: &quot;Trois étapes reliées : définir, composer, déployer.&quot;
+  },
+  &quot;caption&quot;: {
+    &quot;en&quot;: &quot;One structure. A language for every reader.&quot;,
+    &quot;fr&quot;: &quot;Une structure. Une langue pour chaque lecteur.&quot;
+  }
+}</code></pre>
+                </div>
+                <div class="sample">
+                  <p class="sample-label">Illustrative result · English</p>
+                  <div class="sample-content">
+                    <figure>
+                      <img
+                        src="./examples/content/images/diagram-en.svg"
+                        width="600"
+                        height="220"
+                        loading="lazy"
+                        alt="Three connected steps: Define, Compose, Deploy."
+                      />
+                      <figcaption>
+                        One structure. A language for every reader.
+                      </figcaption>
+                    </figure>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="showcase-panel"
+              id="component-divider"
+              aria-labelledby="heading-divider"
+              data-component-panel
+            >
+              <h3 id="heading-divider">Divider</h3>
+              <p>Add a quiet separation between related groups of content.</p>
+              <div class="showcase-layout">
+                <div class="editor">
+                  <div class="editor-bar">
+                    <span class="editor-filename"
+                      ><span class="file-dot" aria-hidden="true"></span
+                      >Component definition</span
+                    ><button
+                      class="copy-button"
+                      type="button"
+                      data-copy-target="json-divider"
+                      data-copy-name="Divider JSON"
+                      aria-label="Copy Divider JSON"
+                      hidden
+                    >
+                      Copy
+                    </button>
+                  </div>
+                  <pre
+                    tabindex="0"
+                    role="region"
+                    aria-label="Divider JSON"
+                  ><code id="json-divider" data-json data-schema="component">{
+  &quot;type&quot;: &quot;divider&quot;
+}</code></pre>
+                </div>
+                <div class="sample">
+                  <p class="sample-label">Illustrative result · English</p>
+                  <div class="sample-content">
+                    <p>One idea.</p>
+                    <hr />
+                    <p>A little space for the next.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+            <section
+              class="showcase-panel"
+              id="component-section-menu"
+              aria-labelledby="heading-section-menu"
+              data-component-panel
+            >
+              <h3 id="heading-section-menu">Section menu</h3>
+              <p>
+                Generate navigation from the section tree. One definition
+                supplies both drawer links and content cards.
+              </p>
+              <div class="showcase-layout">
+                <div class="editor">
+                  <div class="editor-bar">
+                    <span class="editor-filename"
+                      ><span class="file-dot" aria-hidden="true"></span
+                      >Component definition</span
+                    ><button
+                      class="copy-button"
+                      type="button"
+                      data-copy-target="json-section-menu"
+                      data-copy-name="Section menu JSON"
+                      aria-label="Copy Section menu JSON"
+                      hidden
+                    >
+                      Copy
+                    </button>
+                  </div>
+                  <pre
+                    tabindex="0"
+                    role="region"
+                    aria-label="Section menu JSON"
+                  ><code id="json-section-menu" data-json data-schema="component">{
+  &quot;type&quot;: &quot;section-menu&quot;,
+  &quot;source&quot;: &quot;root&quot;,
+  &quot;layout&quot;: &quot;cards&quot;
+}</code></pre>
+                </div>
+                <div class="sample">
+                  <p class="sample-label">Illustrative result · English</p>
+                  <div class="sample-content">
+                    <button
+                      type="button"
+                      class="sample-navigation"
+                      data-illustrative-action
+                      disabled
+                    >
+                      <span
+                        ><strong>Resources</strong
+                        ><small
+                          >Guides and ideas for your next step.</small
+                        ></span
+                      ><svg
+                        class="icon"
+                        viewBox="0 0 24 24"
+                        aria-hidden="true"
+                        focusable="false"
+                      >
+                        <path d="M4 12h15m-6-6 6 6-6 6" />
+                      </svg>
+                    </button>
+                    <p class="sample-feedback" data-preview-feedback>
+                      Generated from the example’s
+                      <code>resources</code> section.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <p class="fine-print showcase-note">
+            These are lightweight HTML illustrations, not the Appstractify
+            runtime. Application actions such as <code>/resources</code> refer
+            to the included example’s section tree.
+            <a
+              href="https://github.com/steelem0/appstractify/blob/main/docs/components/README.md"
+              >Read the full component reference
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M14 4h6v6m0-6L10 14M9 4H4v16h16v-5" /></svg
+            ></a>
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="section"
+        id="multilingual"
+        aria-labelledby="multilingual-title"
+        tabindex="-1"
+      >
+        <div class="container split">
+          <div class="stack">
+            <p class="kicker">04 / Language belongs with content</p>
+            <h2 id="multilingual-title">
+              One application.<br /><span class="accent"
+                >Multiple languages.</span
+              >
+            </h2>
+            <p class="intro-copy">
+              Create multilingual applications without maintaining duplicate
+              structures or embedding localization logic in your content. Store
+              translations alongside the values they describe.
+            </p>
+            <ul class="supported-values">
+              <li>Text, application names and section titles</li>
+              <li>Navigation labels and accessibility names</li>
+              <li>Image sources, full-size assets, alt text and captions</li>
+              <li>Equivalent external URLs in different languages</li>
+            </ul>
+            <p class="fine-print">
+              Structure, formatting and internal routes stay shared. The
+              framework resolves selected, default and configured fallback
+              languages, and reports missing translations.
+            </p>
+            <details>
+              <summary>See how external destinations localize</summary>
+              <div class="editor">
+                <div class="editor-bar">
+                  <span class="editor-filename"
+                    ><span class="file-dot" aria-hidden="true"></span>External
+                    button · component definition</span
+                  ><button
+                    class="copy-button"
+                    type="button"
+                    data-copy-target="localized-external-json"
+                    data-copy-name="localized external URL JSON"
+                    aria-label="Copy localized external URL JSON"
+                    hidden
+                  >
+                    Copy
+                  </button>
+                </div>
+                <pre
+                  tabindex="0"
+                  role="region"
+                  aria-label="localized external URL JSON"
+                ><code id="localized-external-json" data-json data-schema="component">{
+  &quot;type&quot;: &quot;button&quot;,
+  &quot;text&quot;: {
+    &quot;en&quot;: &quot;Read more&quot;,
+    &quot;fr&quot;: &quot;En savoir plus&quot;
+  },
+  &quot;action&quot;: {
+    &quot;type&quot;: &quot;external&quot;,
+    &quot;target&quot;: {
+      &quot;en&quot;: &quot;https://example.com/en&quot;,
+      &quot;fr&quot;: &quot;https://example.com/fr&quot;
+    }
+  }
+}</code></pre>
+              </div>
+              <p class="fine-print">
+                Example destinations illustrate the contract. Application logic
+                stays in Angular; JSON stores the values.
+              </p>
+            </details>
+            <a
+              class="text-link"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/localization/localized-assets-and-urls.md"
+              >Explore localized assets and URLs
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg
+            ></a>
+          </div>
+          <div
+            class="locale-display"
+            data-localized-preview
+            data-definition="localized-image-json"
+          >
+            <div class="locale-toolbar">
+              <span>Same component. Different language.</span>
+              <div
+                class="language-controls"
+                role="group"
+                aria-label="Illustrative preview language"
+                data-preview-language-controls
+                hidden
+              >
+                <button
+                  type="button"
+                  lang="en"
+                  aria-label="English preview"
+                  aria-pressed="true"
+                  data-preview-language="en"
+                >
+                  EN</button
+                ><button
+                  type="button"
+                  lang="fr"
+                  aria-label="Aperçu en français"
+                  aria-pressed="false"
+                  data-preview-language="fr"
+                >
+                  FR
+                </button>
+              </div>
+            </div>
+            <figure data-preview-content lang="en">
+              <div class="locale-image">
+                <img
+                  src="./examples/content/images/diagram-en.svg"
+                  data-preview-image
+                  width="600"
+                  height="220"
+                  loading="lazy"
+                  alt="Three connected steps: Define, Compose, Deploy."
+                />
+              </div>
+              <figcaption data-preview-field="caption">
+                One structure. A language for every reader.
+              </figcaption>
+            </figure>
+            <div class="editor">
+              <div class="editor-bar">
+                <span class="editor-filename"
+                  ><span class="file-dot" aria-hidden="true"></span>Image ·
+                  component definition</span
+                ><button
+                  class="copy-button"
+                  type="button"
+                  data-copy-target="localized-image-json"
+                  data-copy-name="localized image JSON"
+                  aria-label="Copy localized image JSON"
+                  hidden
+                >
+                  Copy
+                </button>
+              </div>
+              <pre
+                tabindex="0"
+                role="region"
+                aria-label="localized image JSON"
+              ><code id="localized-image-json" data-json data-schema="component">{
+  &quot;type&quot;: &quot;image&quot;,
+  &quot;src&quot;: {
+    &quot;en&quot;: &quot;images/diagram-en.svg&quot;,
+    &quot;fr&quot;: &quot;images/diagram-fr.svg&quot;
+  },
+  &quot;alt&quot;: {
+    &quot;en&quot;: &quot;Three connected steps: Define, Compose, Deploy.&quot;,
+    &quot;fr&quot;: &quot;Trois étapes reliées : définir, composer, déployer.&quot;
+  },
+  &quot;caption&quot;: {
+    &quot;en&quot;: &quot;One structure. A language for every reader.&quot;,
+    &quot;fr&quot;: &quot;Une structure. Une langue pour chaque lecteur.&quot;
+  }
+}</code></pre>
+            </div>
+            <p class="fine-print" style="margin-top: 1rem">
+              Translated image files matter when labels are embedded in a
+              diagram. Document, audio and video components are planned; they
+              are not available today.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section a11y-section"
+        id="accessibility"
+        aria-labelledby="accessibility-title"
+        tabindex="-1"
+      >
+        <div class="container split">
+          <div class="stack">
+            <p class="kicker">05 / A foundational requirement</p>
+            <h2 id="accessibility-title">
+              Accessibility is architecture.<br /><span class="accent"
+                >Not an afterthought.</span
+              >
+            </h2>
+            <p class="intro-copy">
+              Accessible experiences begin with the way an application is put
+              together. Appstractify builds on semantic content, meaningful
+              interaction patterns and WCAG 2.2 Level AA design objectives.
+            </p>
+            <p class="note">
+              The framework provides capabilities, not automatic conformance.
+              Authors still need to write meaningful content, review
+              translations and contrast, and test with keyboards, assistive
+              technology and real users.
+            </p>
+            <a
+              class="text-link"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/accessibility/accessibility-checklist.md"
+              >Use the author accessibility checklist
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg
+            ></a>
+          </div>
+          <ul class="a11y-checks">
+            <li>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="m5 12 4 4L19 6" />
+              </svg>
+              <div>
+                <strong>Structure with meaning</strong
+                ><span
+                  >Semantic content and heading checks support a logical reading
+                  order.</span
+                >
+              </div>
+            </li>
+            <li>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="m5 12 4 4L19 6" />
+              </svg>
+              <div>
+                <strong>Interaction beyond a pointer</strong
+                ><span
+                  >Keyboard-operable controls, navigation and a zoomable web
+                  image dialog.</span
+                >
+              </div>
+            </li>
+            <li>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="m5 12 4 4L19 6" />
+              </svg>
+              <div>
+                <strong>Names in the reader’s language</strong
+                ><span
+                  >Localized alternatives, captions and accessible interactive
+                  names.</span
+                >
+              </div>
+            </li>
+            <li>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="m5 12 4 4L19 6" />
+              </svg>
+              <div>
+                <strong>Space for different ways of reading</strong
+                ><span
+                  >Responsive content reflow, visible focus and reduced-motion
+                  styles.</span
+                >
+              </div>
+            </li>
+            <li>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="m5 12 4 4L19 6" />
+              </svg>
+              <div>
+                <strong>Clear author responsibilities</strong
+                ><span
+                  >Good alt text, understandable labels, translated meaning and
+                  independent testing remain essential.</span
+                >
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        class="section"
+        id="education"
+        aria-labelledby="education-title"
+        tabindex="-1"
+      >
+        <div class="container">
+          <div class="split">
+            <div
+              class="object-illustration"
+              role="img"
+              aria-label="A section object with a title, ordered heading and paragraph components, and child-section references"
+            >
+              <p class="object-title">
+                <span>Component definition</span
+                ><span aria-hidden="true">{ }</span>
+              </p>
+              <ul class="object-tree">
+                <li>title <span>a property</span></li>
+                <li>components [ ] <span>an ordered collection</span></li>
+                <li class="nested">heading { } <span>an object</span></li>
+                <li class="nested">
+                  paragraph { } <span>another object</span>
+                </li>
+                <li>sections [ ] <span>relationships</span></li>
+              </ul>
+            </div>
+            <div class="stack">
+              <p class="kicker">06 / Build understanding as you build</p>
+              <h2 id="education-title">
+                Learn to think in objects.<br /><span class="accent"
+                  >Build something real.</span
+                >
+              </h2>
+              <p class="intro-copy">
+                Appstractify introduces software development fundamentals
+                through the creation of functional applications. Learners can
+                start with data and composition before taking on a full
+                programming environment.
+              </p>
+              <ul class="concepts" aria-label="Learning concepts">
+                <li>Objects &amp; properties</li>
+                <li>Arrays</li>
+                <li>Nesting</li>
+                <li>Composition</li>
+                <li>Hierarchies</li>
+                <li>References</li>
+                <li>Declarative development</li>
+                <li>Content / logic separation</li>
+              </ul>
+              <p class="fine-print">
+                JSON is a data format, not an object-oriented programming
+                language. Modeling with it builds a foundation for later
+                programming and software architecture.
+              </p>
+            </div>
+          </div>
+          <div class="use-cases">
+            <h3>For content worth sharing.</h3>
+            <ul class="use-case-grid">
+              <li>
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    d="M12 5C9 2 4 2 2 3v17c3-2 7-1 10 1 3-2 7-3 10-1V3c-2-1-7-1-10 2Zm0 0v16"
+                  /></svg
+                >Educational applications
+              </li>
+              <li>
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    d="m12 2 10 6-10 6L2 8l10-6ZM2 12l10 6 10-6M2 16l10 6 10-6"
+                  /></svg
+                >Training resources
+              </li>
+              <li>
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    d="M20 3C9 2 2 7 4 15c2 8 14 7 16-12ZM5 20 17 7M8 14h6"
+                  /></svg
+                >Field guides
+              </li>
+              <li>
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <rect x="2" y="3" width="20" height="18" rx="2" />
+                  <circle cx="8" cy="9" r="2" />
+                  <path d="m3 19 6-6 4 4 4-5 5 6" /></svg
+                >Museum & exhibition guides
+              </li>
+              <li>
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <rect x="2" y="7" width="20" height="15" rx="2" />
+                  <path d="M8 7V3h8v4M2 12h20m-12 0v3h4v-3" /></svg
+                >Employee handbooks
+              </li>
+              <li>
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    d="m2 5 6-3 8 3 6-3v17l-6 3-8-3-6 3V5Zm6-3v17m8-14v17"
+                  /></svg
+                >Travel guides
+              </li>
+              <li>
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path
+                    d="M12 5C9 2 4 2 2 3v17c3-2 7-1 10 1 3-2 7-3 10-1V3c-2-1-7-1-10 2Zm0 0v16"
+                  /></svg
+                >Reference manuals
+              </li>
+              <li>
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <rect x="3" y="3" width="7" height="7" rx="1" />
+                  <rect x="14" y="3" width="7" height="7" rx="1" />
+                  <rect x="3" y="14" width="7" height="7" rx="1" />
+                  <rect x="14" y="14" width="7" height="7" rx="1" /></svg
+                >Product catalogues
+              </li>
+              <li>
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M12 11v6m0-10v1" /></svg
+                >Informational applications
+              </li>
+              <li>
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <circle cx="12" cy="12" r="10" />
+                  <ellipse cx="12" cy="12" rx="4" ry="10" />
+                  <path d="M2 12h20M4 6h16M4 18h16" /></svg
+                >Multilingual resource libraries
+              </li>
+            </ul>
+            <p class="fine-print" style="margin-top: 1rem">
+              Potential uses for a content-driven framework, not claims about
+              existing customers or deployments.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section get-started"
+        id="getting-started"
+        aria-labelledby="start-title"
+        tabindex="-1"
+      >
+        <div class="container">
+          <div class="section-intro">
+            <div>
+              <p class="kicker">07 / Start with one small application</p>
+              <h2 id="start-title">
+                Your first page<br /><span class="accent">starts here.</span>
+              </h2>
+            </div>
+            <p>
+              You do not need to write Angular components to author content.
+              Install the framework, run the demonstration and make it your own
+              through JSON.
+            </p>
+          </div>
+          <div class="split">
+            <ol class="get-started-list">
+              <li>
+                <div>
+                  <strong>Clone and install.</strong>
+                  <p>
+                    Use Node <code>^24.15.0</code> or <code>≥26.0.0</code> and
+                    npm, as declared by the framework.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>Start the demonstration.</strong>
+                  <p>
+                    Run <code>npm start</code> and open
+                    <code>http://localhost:4200</code> in your browser.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>Define your content.</strong>
+                  <p>
+                    Edit <code>src/assets/content/app.json</code>, section JSON
+                    and local images. Keep the framework’s
+                    <code>schemas/</code> and <code>src/app/</code> intact.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <strong>Preview, validate and build.</strong>
+                  <p>
+                    Save and reload to preview content changes. Check
+                    diagnostics, then build the web application. Native
+                    packaging has separate setup steps.
+                  </p>
+                </div>
+              </li>
+            </ol>
+            <div>
+              <div class="editor">
+                <div class="editor-bar">
+                  <span class="editor-filename"
+                    ><span class="file-dot" aria-hidden="true"></span
+                    >terminal</span
+                  ><button
+                    class="copy-button"
+                    type="button"
+                    data-copy-target="start-commands"
+                    data-copy-name="getting-started commands"
+                    aria-label="Copy getting-started commands"
+                    hidden
+                  >
+                    Copy
+                  </button>
+                </div>
+                <pre
+                  tabindex="0"
+                  role="region"
+                  aria-label="getting-started commands"
+                ><code id="start-commands">git clone --branch main https://github.com/steelem0/appstractify.git
+cd appstractify
+npm ci
+npm start</code></pre>
+              </div>
+              <p class="command-note">
+                Commands run in the framework checkout, not this static website
+                branch.
+              </p>
+              <div class="editor">
+                <div class="editor-bar">
+                  <span class="editor-filename"
+                    ><span class="file-dot" aria-hidden="true"></span
+                    >terminal</span
+                  ><button
+                    class="copy-button"
+                    type="button"
+                    data-copy-target="build-commands"
+                    data-copy-name="build commands"
+                    aria-label="Copy build commands"
+                    hidden
+                  >
+                    Copy
+                  </button>
+                </div>
+                <pre
+                  tabindex="0"
+                  role="region"
+                  aria-label="build commands"
+                ><code id="build-commands">npm run docs:check
+npm run build</code></pre>
+              </div>
+              <p class="command-note">
+                Web output is <code>www/</code>. See the deployment guides
+                before hosting or preparing native builds.
+              </p>
+            </div>
+          </div>
+          <div class="actions" style="margin-top: 2rem">
+            <a
+              class="button button-primary"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/getting-started/your-first-app.md"
+              >Create your first app
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg></a
+            ><a
+              class="text-link"
+              href="https://github.com/steelem0/appstractify/tree/main/docs/examples"
+              >Explore complete examples
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M14 4h6v6m0-6L10 14M9 4H4v16h16v-5" /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section"
+        id="documentation"
+        aria-labelledby="docs-title"
+        tabindex="-1"
+      >
+        <div class="container">
+          <div class="section-intro">
+            <div>
+              <p class="kicker">08 / Keep exploring</p>
+              <h2 id="docs-title">
+                From first principles<br /><span class="accent"
+                  >to complete applications.</span
+                >
+              </h2>
+            </div>
+            <p>
+              A curated way into the authoritative documentation on the stable
+              <code>main</code> branch. Follow a learning path or look up the
+              exact property you need.
+            </p>
+          </div>
+          <nav class="docs-grid" aria-label="Framework documentation">
+            <a
+              class="doc-link"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/getting-started/installation.md"
+              ><div>
+                <strong>Getting started</strong
+                ><span>Install, preview and create your first app.</span>
+              </div>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg></a
+            ><a
+              class="doc-link"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/fundamentals/understanding-json.md"
+              ><div>
+                <strong>Understanding JSON</strong
+                ><span>Objects, properties, arrays and composition.</span>
+              </div>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg></a
+            ><a
+              class="doc-link"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/application/application-configuration.md"
+              ><div>
+                <strong>Application configuration</strong
+                ><span>Names, languages and the application tree.</span>
+              </div>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg></a
+            ><a
+              class="doc-link"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/application/sections.md"
+              ><div>
+                <strong>Sections & navigation</strong
+                ><span>Organize pages and generate navigation.</span>
+              </div>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg></a
+            ><a
+              class="doc-link"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/components/README.md"
+              ><div>
+                <strong>Component reference</strong
+                ><span>Every implemented component and property.</span>
+              </div>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg></a
+            ><a
+              class="doc-link"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/localization/localization-syntax.md"
+              ><div>
+                <strong>Multilingual content</strong
+                ><span>Language maps, assets, URLs and fallback.</span>
+              </div>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg></a
+            ><a
+              class="doc-link"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/accessibility/accessible-content.md"
+              ><div>
+                <strong>Accessibility</strong
+                ><span>Author meaningful, accessible content.</span>
+              </div>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg></a
+            ><a
+              class="doc-link"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/styling/component-presentation.md"
+              ><div>
+                <strong>Styling & presentation</strong
+                ><span>Available JSON options and theme boundaries.</span>
+              </div>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg></a
+            ><a
+              class="doc-link"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/validation/troubleshooting.md"
+              ><div>
+                <strong>Validation & troubleshooting</strong
+                ><span>Find and correct content errors.</span>
+              </div>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg></a
+            ><a
+              class="doc-link"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/deployment/web.md"
+              ><div>
+                <strong>Deployment</strong
+                ><span>Web hosting and native preparation.</span>
+              </div>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg></a
+            ><a
+              class="doc-link"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/contributors/architecture.md"
+              ><div>
+                <strong>Contributor guide</strong
+                ><span>Contracts, registration and framework tests.</span>
+              </div>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg></a
+            ><a
+              class="doc-link"
+              href="https://github.com/steelem0/appstractify/blob/main/docs/README.md#learning-path"
+              ><div>
+                <strong>Seven practical tutorials</strong
+                ><span>From a first page to a complete application.</span>
+              </div>
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <path d="M4 12h15m-6-6 6 6-6 6" /></svg
+            ></a>
+          </nav>
+        </div>
+      </section>
+
+      <section
+        class="stack-section"
+        id="technology"
+        aria-labelledby="technology-title"
+        tabindex="-1"
+      >
+        <div class="container">
+          <h2 class="stack-heading" id="technology-title">
+            A focused framework, built on familiar tools
+          </h2>
+          <dl class="tech-list">
+            <div>
+              <dt>Angular</dt>
+              <dd>
+                Application architecture, reactive state and dynamic rendering.
+              </dd>
+            </div>
+            <div>
+              <dt>Ionic</dt>
+              <dd>Responsive, native-style application components.</dd>
+            </div>
+            <div>
+              <dt>Capacitor</dt>
+              <dd>Native packaging and platform integration.</dd>
+            </div>
+            <div>
+              <dt>TypeScript</dt>
+              <dd>Typed content contracts and component definitions.</dd>
+            </div>
+            <div>
+              <dt>JSON Schema</dt>
+              <dd>Structured validation and authoring tools.</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section
+        class="section"
+        id="roadmap"
+        aria-labelledby="roadmap-title"
+        tabindex="-1"
+      >
+        <div class="container">
+          <div class="section-intro">
+            <div>
+              <p class="kicker">09 / A foundation with room to grow</p>
+              <h2 id="roadmap-title">
+                Built in the open.<br /><span class="accent"
+                  >Moving with purpose.</span
+                >
+              </h2>
+            </div>
+            <p>
+              Start with what is available. Follow what comes next. This is an
+              early-stage project; planned capabilities have no promised release
+              dates.
+            </p>
+          </div>
+          <ol class="roadmap-list">
+            <li class="roadmap-item">
+              <span class="status status-available">Available</span>
+              <h3>Framework foundation</h3>
+              <p>
+                Local JSON rendering, recursive composition, generated
+                navigation, nine components and two action types.
+              </p>
+            </li>
+            <li class="roadmap-item">
+              <span class="status status-available">Available</span>
+              <h3>Structured localization</h3>
+              <p>
+                Shared strings or language maps for text, accessibility, images
+                and external destinations. A zoomable web image viewer.
+              </p>
+            </li>
+            <li class="roadmap-item">
+              <span class="status status-active">Active development</span>
+              <h3>Framework refinement</h3>
+              <p>
+                The initial public release is evolving. Content contracts and
+                APIs may change; broader accessibility and device testing remain
+                priorities.
+              </p>
+            </li>
+            <li class="roadmap-item">
+              <span class="status status-planned">Planned</span>
+              <h3>Expanded content library</h3>
+              <p>
+                General lists, tables, content accordions, galleries,
+                audio/video and document components.
+              </p>
+            </li>
+            <li class="roadmap-item">
+              <span class="status status-planned">Planned</span>
+              <h3>Native platform capabilities</h3>
+              <p>
+                Native image viewers, galleries, document handling and further
+                platform integration. Native device verification is still
+                needed.
+              </p>
+            </li>
+            <li class="roadmap-item">
+              <span class="status status-planned">Planned</span>
+              <h3>Advanced theming</h3>
+              <p>
+                Application-wide JSON theme configuration and deeper visual
+                customization. Component presentation options already exist.
+              </p>
+            </li>
+            <li class="roadmap-item">
+              <span class="status status-planned">Planned</span>
+              <h3>Appstractify Studio</h3>
+              <p>
+                A separate development application for configuration, sections,
+                components, translations, assets, themes, live previews and
+                contrast checks.
+              </p>
+            </li>
+            <li class="roadmap-item">
+              <span class="status status-planned">Planned</span>
+              <h3>Developer experience & distribution</h3>
+              <p>
+                Richer editor completion, an interactive playground, reusable
+                framework packages and application scaffolding. Documentation
+                and schema validation are available today.
+              </p>
+            </li>
+          </ol>
+          <aside class="studio-note" aria-labelledby="studio-note-title">
+            <h3 id="studio-note-title">
+              An editor for development. A focused runtime for production.
+            </h3>
+            <p>
+              Appstractify Studio is planned as a separate development
+              application for visual authoring and configuration. Only generated
+              content and configuration will belong in production builds. Studio
+              and its development server will never be part of a production web,
+              Android or iOS application bundle.
+            </p>
+          </aside>
+          <p class="fine-print" style="margin-top: 1.5rem">
+            <a
+              href="https://github.com/steelem0/appstractify/blob/main/docs/roadmap.md"
+              >Read the framework roadmap</a
+            >
+            and
+            <a
+              href="https://github.com/steelem0/appstractify/blob/main/docs/reference/implementation-status.md"
+              >current implementation limits</a
+            >.
+          </p>
+        </div>
+      </section>
+
+      <section
+        class="section open-source"
+        id="open-source"
+        aria-labelledby="source-title"
+        tabindex="-1"
+      >
+        <div class="container split">
+          <div class="stack">
+            <p class="kicker">10 / Independent, by design</p>
+            <h2 id="source-title">
+              Open source.<br /><span class="accent">Open possibilities.</span>
+            </h2>
+            <p class="intro-copy">
+              Appstractify is an independent project in active development,
+              released under the MIT License. Explore the implementation, try an
+              idea, or help make the framework more useful and accessible.
+            </p>
+            <p class="fine-print">
+              This is the initial public release. Content contracts, schemas and
+              framework APIs may evolve. There are no implied support
+              commitments.
+            </p>
+            <div class="actions">
+              <a
+                class="button button-primary"
+                href="https://github.com/steelem0/appstractify"
+                >Explore the source
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M14 4h6v6m0-6L10 14M9 4H4v16h16v-5" /></svg></a
+              ><a
+                class="text-link"
+                href="https://github.com/steelem0/appstractify/blob/main/LICENSE"
+                >Read the MIT License
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M4 12h15m-6-6 6 6-6 6" /></svg
+              ></a>
+            </div>
+          </div>
+          <ul class="source-links">
+            <li>
+              <a
+                href="https://github.com/steelem0/appstractify/blob/main/docs/README.md"
+                >Read the documentation
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M4 12h15m-6-6 6 6-6 6" /></svg
+              ></a>
+            </li>
+            <li>
+              <a href="https://github.com/steelem0/appstractify/releases"
+                >View project releases
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M4 12h15m-6-6 6 6-6 6" /></svg
+              ></a>
+            </li>
+            <li>
+              <a href="https://github.com/steelem0/appstractify/issues/new"
+                >Report an issue
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M4 12h15m-6-6 6 6-6 6" /></svg
+              ></a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/steelem0/appstractify/issues/new?title=Feature%20suggestion%3A%20"
+                >Suggest a feature
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M4 12h15m-6-6 6 6-6 6" /></svg
+              ></a>
+            </li>
+            <li>
+              <a
+                href="https://github.com/steelem0/appstractify/blob/main/docs/contributors/architecture.md"
+                >Understand the architecture
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M4 12h15m-6-6 6 6-6 6" /></svg
+              ></a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        class="section"
+        id="creator"
+        aria-labelledby="creator-title"
+        tabindex="-1"
+      >
+        <div class="container creator">
+          <p class="creator-label">THE PERSON BEHIND THE PROJECT</p>
+          <div>
+            <h2 id="creator-title">Created by Marcy Steele</h2>
+            <p>
+              Marcy Steele is a software engineer and project management
+              professional with experience in cross-platform application
+              development, software architecture, accessibility and digital
+              product delivery.
+            </p>
+            <p style="margin-top: 1rem">
+              Appstractify brings together her interests in reusable software
+              architecture, accessible digital experiences and making
+              application development more approachable.
+            </p>
+            <div class="creator-links">
+              <a class="text-link" href="https://marcysteele.com"
+                >marcysteele.com
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M14 4h6v6m0-6L10 14M9 4H4v16h16v-5" /></svg></a
+              ><a class="text-link" href="https://github.com/steelem0"
+                >GitHub profile
+                <svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  aria-hidden="true"
+                  focusable="false"
+                >
+                  <path d="M14 4h6v6m0-6L10 14M9 4H4v16h16v-5" /></svg
+              ></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <a class="wordmark" href="#overview" aria-label="Appstractify home"
+              ><svg
+                class="brand-symbol"
+                viewBox="0 0 40 40"
+                aria-hidden="true"
+                focusable="false"
+              >
+                <g
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M14 5h-4v9c0 4-2 6-5 6 3 0 5 2 5 6v9h4M26 5h4v9c0 4 2 6 5 6-3 0-5 2-5 6v9h-4"
+                  />
+                </g>
+                <path fill="currentColor" d="M17 13h6v5h-6zm0 9h6v5h-6z" /></svg
+              ><span>Appstractify</span></a
+            >
+            <p class="footer-tagline">Define. Compose. Deploy.</p>
+          </div>
+          <nav class="footer-nav" aria-label="Footer navigation">
+            <a href="https://github.com/steelem0/appstractify">GitHub</a
+            ><a
+              href="https://github.com/steelem0/appstractify/blob/main/docs/README.md"
+              >Documentation</a
+            ><a href="https://github.com/steelem0/appstractify/releases"
+              >Releases</a
+            ><a href="https://github.com/steelem0/appstractify/issues">Issues</a
+            ><a
+              href="https://github.com/steelem0/appstractify/blob/main/LICENSE"
+              >MIT License</a
+            ><a href="https://marcysteele.com">Marcy Steele’s portfolio</a>
+          </nav>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            Appstractify is an independent open-source project created and
+            maintained by Marcy Steele.
+          </p>
+          <p>Copyright © 2026 Marcy Steele.</p>
+        </div>
+      </div>
+    </footer>
+    <p
+      id="site-status"
+      class="visually-hidden"
+      role="status"
+      aria-live="polite"
+      aria-atomic="true"
+    ></p>
+    <script type="application/json" id="preview-application" data-schema="app">
+      {
+        "name": {
+          "en": "My first application",
+          "fr": "Ma première application"
+        },
+        "version": "1.0.0",
+        "languages": ["en", "fr"],
+        "defaultLanguage": "en",
+        "sections": ["home", "resources"]
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,86 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="600"
+  height="220"
+  viewBox="0 0 600 220"
+  lang="en"
+>
+  <rect width="600" height="220" rx="8" fill="#f5f2fc" />
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect
+      x="24"
+      y="55"
+      width="168"
+      height="110"
+      rx="8"
+      fill="#fff"
+      stroke="#78609d"
+      stroke-width="2"
+    />
+    <text x="40" y="87" fill="#6841b0" font-size="14">01</text>
+    <text
+      x="108"
+      y="129"
+      fill="#332747"
+      font-size="17"
+      text-anchor="middle"
+      font-weight="bold"
+    >
+      DEFINE
+    </text>
+    <path
+      d="M198 110h12m-5-5 5 5-5 5"
+      fill="none"
+      stroke="#6841b0"
+      stroke-width="2"
+    />
+    <rect
+      x="216"
+      y="55"
+      width="168"
+      height="110"
+      rx="8"
+      fill="#fff"
+      stroke="#78609d"
+      stroke-width="2"
+    />
+    <text x="232" y="87" fill="#6841b0" font-size="14">02</text>
+    <text
+      x="300"
+      y="129"
+      fill="#332747"
+      font-size="17"
+      text-anchor="middle"
+      font-weight="bold"
+    >
+      COMPOSE
+    </text>
+    <path
+      d="M390 110h12m-5-5 5 5-5 5"
+      fill="none"
+      stroke="#6841b0"
+      stroke-width="2"
+    />
+    <rect
+      x="408"
+      y="55"
+      width="168"
+      height="110"
+      rx="8"
+      fill="#fff"
+      stroke="#78609d"
+      stroke-width="2"
+    />
+    <text x="424" y="87" fill="#6841b0" font-size="14">03</text>
+    <text
+      x="492"
+      y="129"
+      fill="#332747"
+      font-size="17"
+      text-anchor="middle"
+      font-weight="bold"
+    >
+      DEPLOY
+    </text>
+  </g>
+</svg>
